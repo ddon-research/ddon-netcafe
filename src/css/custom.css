@@ -465,12 +465,41 @@ a.gnavi-tab:hover { color: #fffaf0; }
   margin: 8px 12px 8px 0;
 }
 
-/* Prevent wrapped EN h3.sub_title from overlapping adjacent banner below */
-html[lang="en"] .ddon-netcafe-page.privilege #main h3.sub_title {
+/* Keep EN h3.sub_title headings and coffee icons vertically centered and inside the 680px box */
+html[lang="en"] .ddon-netcafe-page:not(#obstacle):not(#notice) #main h3.sub_title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 680px;
+  min-height: 47px;
+  height: auto;
+  padding: 6px 20px 10px;
   margin-bottom: 6px;
-  line-height: 1.35;
+  line-height: 1.3;
+  font-size: 14px;
+  background-size: 100% 100%;
 }
-html[lang="en"] .ddon-netcafe-page.privilege #main .blockSet h3.treasuer span span {
+html[lang="en"] .ddon-netcafe-page.privilege #main h3.sub_title > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px 6px;
+  padding-left: 0;
+  max-width: 100%;
+}
+html[lang="en"] .ddon-netcafe-page.privilege #main h3.sub_title > span::before {
+  position: static;
   display: inline-block;
-  padding-left: 4px;
+  flex: 0 0 auto;
+  line-height: 1;
+  margin-right: 2px;
+}
+html[lang="en"] .ddon-netcafe-page.privilege #main h3.sub_title span span {
+  display: inline;
+  padding-left: 0;
+  vertical-align: baseline;
+  font-size: 12px;
+  font-weight: normal;
 }
