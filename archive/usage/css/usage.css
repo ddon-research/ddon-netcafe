@@ -1,0 +1,53 @@
+@charset "UTF-8";
+/*--------------------------------------------------
+usage
+--------------------------------------------------*/
+/* navi */
+#side ul.navi_usage {padding:0 9px; margin-top:9px; background:url(../../Common/img/navi/navi_left_bottom.png) left bottom no-repeat; padding-bottom:18px;}
+#side .navi_usage li {margin-bottom:2px;}
+#side li.navi_whats a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_whats.png) 250px 0;}
+#side li.navi_whats a:hover {background-position:0 0;}
+#side li.navi_find a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_find.png) 250px 0;}
+#side li.navi_find a:hover {background-position:0 0;}
+#side li.navi_enter a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_enter.png) 250px 0;}
+#side li.navi_enter a:hover {background-position:0 0;}
+#side li.navi_play a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_play.png) 250px 0;}
+#side li.navi_play a:hover {background-position:0 0;}
+/* main */
+.usage #main {width:680px; padding-bottom:6px; background:#191919 url(../../Common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.usage #main .blockSet {overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+.usage #main {width:680px; padding-bottom:16px; background:#191919 url(../../Common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.usage #main .blockSet {overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+.usage #main h3 + p {padding:5px 20px 26px;}
+.usage #main h3 + p span.link {margin-top:8px;}
+.usage #main .blockSet h4 {clear:both; width:100%; height:auto; padding:4px 38px 6px; margin:13px -38px 0; line-height:1.4; border:1px solid #0e0e0e; background:#262626 url(../../Common/img/parts/parts_line_black.png) repeat-x left bottom; text-align:center; font-weight:normal; font-size:15px; color:#a39a72;}
+.usage #main .blockSet h4 + p {padding:13px 20px 26px;}
+.usage #main .blockSet p + p {padding:0 20px 13px; margin-top:-10px;}
+.usage #main .blockSet .caution {color:#f39700;}
+.usage #main .blockSet .imgBox {margin:26px auto; text-align:center;}
+.usage #main .blockSet p.line_black {padding:13px 20px 20px; background-position:top;}
+/*--------------------------------------------------
+whats
+--------------------------------------------------*/
+#whats #side li.navi_whats a {background-position:0 0;}
+/*--------------------------------------------------
+find
+--------------------------------------------------*/
+#find #side li.navi_find a {background-position:0 0;}
+/*--------------------------------------------------
+enter
+--------------------------------------------------*/
+#enter #side li.navi_enter a {background-position:0 0;}
+/*--------------------------------------------------
+play
+--------------------------------------------------*/
+#play #side li.navi_play a {background-position:0 0;}
+#play #main .blockSet .play_txt01 {margin:-8px 0 26px 0;}
+#play #main .blockSet .play_txt01 p {padding:13px 20px;}
+#play #main .blockSet .play_txt01 p + p {padding:0 20px 13px; margin:0;}
+#play #main .blockSet .imgR {float:right; padding:5px 20px 0 20px;}
+#play #main .blockSet .caution {margin-top:0;}
+
+#play #main .play_box {margin:0 20px 26px; background:#212021; border:1px solid #464444; font-size:13px;}
+#play #main .play_box h4 {margin:0; padding:8px 0 10px; text-align:center; font-size:14px; font-weight:normal; box-sizing:border-box;}
+#play #main .play_box p {padding:10px 20px 13px; line-height:1.6; font-size:14px;}

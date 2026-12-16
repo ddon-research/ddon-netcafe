@@ -1,0 +1,78 @@
+@charset "utf-8";
+/*--------------------------------------------------
+support
+--------------------------------------------------*/
+.support #main {width:680px; padding-bottom:6px; background:#191919 url(../../Common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.support #main .blockSet {overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+/*--------------------------------------------------
+obstacle
+--------------------------------------------------*/
+#obstacle #main .blockSet h3.sub_title {width:640px; height:auto; padding:8px 20px 9px; margin:13px 0; line-height:1.4; border:1px solid #0e0e0e; background:#262626 url(../../Common/img/parts/parts_line_black.png) repeat-x left bottom; text-align:center; color:#a39a72;}
+#obstacle #main h4 {position:relative; padding:3px 0 3px 8px; margin:10px 20px 10px; text-align:left; font-size:15px; color:#a39a72; font-weight:bold;}
+#obstacle #main h4:before {content:" "; position:absolute; top:6px; left:0; width:2px; height:18px; background:#8f8d8e;}
+#obstacle #main h3 + p {margin:5px 20px 5px;}
+#obstacle #main p + p {margin:0 20px 20px;}
+#obstacle #main dl + h4 {margin:13px 20px 0 20px;}
+#obstacle #main h4 + p {padding:0 20px;}
+#obstacle #main dl {width:680px; padding:13px 0 10px;}
+#obstacle #main dt {padding:0 20px 3px;}
+#obstacle #main dd {padding:0 20px 8px;}
+#obstacle #main dd li {padding-top:5px; font-weight:bold;}
+#obstacle #main dd .obstacle_txt01 {padding:13px 13px 5px 13px; margin-top:13px; border:1px solid #464444; background:#262626;}
+#obstacle #main dd .obstacle_txt01 p {padding-bottom:8px; margin:0;}
+#obstacle #main .obstacle_txt02 {padding:10px 0 5px;}
+#obstacle #main .obstacle_txt02 p {padding:0 20px 13px; margin:0;}
+#obstacle #main .obstacle_banner {margin:8px 0 5px; line-height:2; text-align:center; font-size:13px;}
+/*--------------------------------------------------
+QA
+--------------------------------------------------*/
+/* navi */
+#QA #side li.navi_qa a {background-position:0 0;}
+/* main */
+#QA #main h3 + p {padding:5px 20px 20px;}
+#QA #main dl.qa_list {margin:0 20px 20px; box-shadow:rgba(0, 0, 0, 0.3) -1px 0px 4px 3px; -webkit-box-shadow:rgba(0, 0, 0, 0.3) -1px 0px 4px 3px; -moz-box-shadow:rgba(0, 0, 0, 0.3) -1px 0px 4px 3px; line-height:1.5;}
+#QA #main dl.qa_list span {color:#a39a72; font-weight:bold;}
+#QA #main dl.qa_list span.link {font-weight:normal;} 
+#QA #main .qa_list dt {display:block; padding:10px 13px; border:2px solid #313031; box-shadow:10px 10px 10px rbga(0,0,0,0.9); background:#212021; cursor:pointer;}
+#QA #main .qa_list dd {padding:8px 13px 13px; background:#2d2c2d;}
+#QA #main .qa_list dd p {padding-bottom:10px;}
+#QA #main .qa_list dd p + p {padding-bottom:0}	
+/*--------------------------------------------------
+inquiry
+--------------------------------------------------*/
+/* navi */
+#inquiry #side li.navi_inquiry a {background-position:0 0;}
+/* main */
+#inquiry #main .inquiry_box {padding:20px; margin:5px 20px 26px; background:#212021; border:1px solid #464444; font-size:13px;}
+#inquiry #main .inquiry_box h4 {margin-bottom:13px; text-align:center; font-size:14px; font-weight:normal;}
+#inquiry #main .inquiry_box .inquiry_txt01 {padding:3px 0 10px; line-height:1.8; font-size:12px; color:#a5c709;}
+#inquiry #main .inquiry_box .inquiry_txt02 {padding-bottom:8px; font-size:13px;}
+#inquiry #main .inquiry_box ul {margin-left:-13px; font-size:13px;}
+#inquiry #main .inquiry_box li {display:inline; margin-left:13px;}
+#inquiry #main h3 + p {padding:5px 20px 13px;}
+#inquiry #main .inquiry_txt03 {padding:0 20px 13px}
+#inquiry #main .inquiry_txt04 {padding:13px; margin:0 20px; border:1px solid #464444;}
+#inquiry #main .inquiry_txt04 h4 {font-size:14px; font-weight:normal; color:#a5c709;}
+#inquiry #main .inquiry_txt04 p {margin-top:8px;}
+#inquiry #main .inquiry_txt04 p span {color:#fc0467;}
+/* form */
+#inquiry #main table {width:640px; margin:20px auto 20px; border-collapse:collapse; background:#2d2c2d; border:1px solid #464444; font-size:14px;}
+#inquiry #main table th {width:40%; padding:8px 13px; background:#212021; border:1px solid #464444; text-align:left; vertical-align:middle; font-weight:normal;}
+#inquiry #main table td {padding:8px 13px; border:1px solid #464444;}
+#inquiry #main table .required {font-size:12px; color:#fc0467;}
+#inquiry #main input {padding:5px; border-style:none; border:1px solid #464444; color:#131314;}
+#inquiry #main input[type="text"] {width:400px;}
+#inquiry #main input[type="text"],
+#inquiry #main textarea {padding:5px; width:400px; box-shadow:rgba(102, 102, 102, 0.8) 0px 0px 9px 0px inset; -webkit-box-shadow:rgba(102, 102, 102, 0.8) 0px 0px 9px 0px inset; -moz-box-shadow:rgba(102, 102, 102, 0.8) 0px 0px 9px 0px inset; border:0;}
+#inquiry #main input[type="checkbox"] {margin-right:7px;}
+#inquiry #main input:focus,#inquiry #main textarea:focus {outline:none;}
+#inquiry #main input[type="radio"]:focus {border:none;}
+#inquiry #main input[type="radio"] {margin-left:5px; vertical-align:text-top;}
+#inquiry #main .radio {line-height:1.8;}
+#inquiry_complete #main h3 + p {padding:5px 20px 13px;}
+/* submitボタン */
+#inquiry #main .form_btn {width:440px; padding-bottom:15px; margin:0 auto; text-align:center;}
+.btn_form {display:inline-block; width:157px; margin:0 30px 12px;}
+.btn_form a {display:block; overflow:hidden; width:157px; height:35px; background:url(../img/btn_form.png)0 0;}
+.btn_form a:hover {background-position:157px 0;}
+.btn_form span {display:block; line-height:35px; text-align:center; font-size:15px; letter-spacing:0.5em; color:#cbcaca;}

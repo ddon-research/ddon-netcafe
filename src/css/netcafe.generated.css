@@ -1,0 +1,855 @@
+/* === common/css/base.css === */
+/*要素のフォントサイズやマージン・パディングをリセット*/
+.ddon-netcafe-page, .ddon-netcafe-page, .ddon-netcafe-page div, .ddon-netcafe-page span, .ddon-netcafe-page object, .ddon-netcafe-page iframe, .ddon-netcafe-page h1, .ddon-netcafe-page h2, .ddon-netcafe-page h3, .ddon-netcafe-page h4, .ddon-netcafe-page h5, .ddon-netcafe-page h6, .ddon-netcafe-page p, .ddon-netcafe-page blockquote, .ddon-netcafe-page pre, .ddon-netcafe-page abbr, .ddon-netcafe-page address, .ddon-netcafe-page cite, .ddon-netcafe-page code, .ddon-netcafe-page del, .ddon-netcafe-page dfn, .ddon-netcafe-page em, .ddon-netcafe-page img, .ddon-netcafe-page ins, .ddon-netcafe-page kbd, .ddon-netcafe-page q, .ddon-netcafe-page samp, .ddon-netcafe-page small, .ddon-netcafe-page strong, .ddon-netcafe-page sub, .ddon-netcafe-page sup, .ddon-netcafe-page var, .ddon-netcafe-page b, .ddon-netcafe-page i, .ddon-netcafe-page dl, .ddon-netcafe-page dt, .ddon-netcafe-page dd, .ddon-netcafe-page ol, .ddon-netcafe-page ul, .ddon-netcafe-page li, .ddon-netcafe-page fieldset, .ddon-netcafe-page form, .ddon-netcafe-page label, .ddon-netcafe-page legend, .ddon-netcafe-page table, .ddon-netcafe-page caption, .ddon-netcafe-page tbody, .ddon-netcafe-page tfoot, .ddon-netcafe-page thead, .ddon-netcafe-page tr, .ddon-netcafe-page th, .ddon-netcafe-page td, .ddon-netcafe-page article, .ddon-netcafe-page aside, .ddon-netcafe-page canvas, .ddon-netcafe-page details, .ddon-netcafe-page figcaption, .ddon-netcafe-page figure, .ddon-netcafe-page footer, .ddon-netcafe-page header, .ddon-netcafe-page hgroup, .ddon-netcafe-page menu, .ddon-netcafe-page nav, .ddon-netcafe-page section, .ddon-netcafe-page summary, .ddon-netcafe-page time, .ddon-netcafe-page mark, .ddon-netcafe-page audio, .ddon-netcafe-page video{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent;}
+
+/*デフォルトフォントの指定と、行の高さをフォントサイズと同じにする*/
+.ddon-netcafe-page{font-family: "Hiragino Kaku Gothic Pro", "メイリオ", "Meiryo", sans-serif; line-height:1;}
+
+/*a要素のフォントサイズなどをリセットしフォントの縦方向の揃え位置を親要素のベースラインに揃えるようにする*/
+.ddon-netcafe-page a{margin:0;padding:0;font-size:100%;vertical-align:baseline;background:transparent;}
+.ddon-netcafe-page a:hover{text-decoration:underline;}
+.ddon-netcafe-page a img{border:none;}
+
+.ddon-netcafe-page table{border-collapse:collapse;border-spacing:0;}
+
+.ddon-netcafe-page fieldset, .ddon-netcafe-page img{border:0;}
+
+.ddon-netcafe-page ol, .ddon-netcafe-page ul{list-style:none;}
+.ddon-netcafe-page object, .ddon-netcafe-page embed{outline:none;}
+.ddon-netcafe-page ins{color:#004b91;text-decoration:underline;}
+
+/*フォーム要素の統一*/
+.ddon-netcafe-page button, .ddon-netcafe-page fieldset, .ddon-netcafe-page form, .ddon-netcafe-page input, .ddon-netcafe-page label, .ddon-netcafe-page legend, .ddon-netcafe-page select, .ddon-netcafe-page textarea{font-family:inherit;font-size:100%;font-style:inherit;font-weight:inherit;vertical-align:baseline;}
+
+/*新規追加要素のデフォルトはすべてインライン要素のため、section要素などをブロック要素へ変更する*/
+.ddon-netcafe-page article, .ddon-netcafe-page aside, .ddon-netcafe-page details, .ddon-netcafe-page figcaption, .ddon-netcafe-page figure, .ddon-netcafe-page footer, .ddon-netcafe-page header, .ddon-netcafe-page hgroup, .ddon-netcafe-page menu, .ddon-netcafe-page nav, .ddon-netcafe-page section{display:block;}
+
+/*nav要素内ulのマーカー（行頭記号）を表示しないようにする*/
+.ddon-netcafe-page nav ul{list-style:none;}
+
+/*引用符の表示が出ないようにする*/
+.ddon-netcafe-page blockquote, .ddon-netcafe-page q{quotes:none;}
+
+/*blockquote要素、q要素の前後にコンテンツを追加しないように指定する*/
+.ddon-netcafe-page blockquote:before, .ddon-netcafe-page blockquote:after, .ddon-netcafe-page q:before, .ddon-netcafe-page q:after{content:'';content:none;}
+
+/* === common/css/common.css === */
+/*--------------------------------------------------
+#link
+--------------------------------------------------*/
+.ddon-netcafe-page a:link{color:#a39a72; text-decoration:none;}
+.ddon-netcafe-page a:visited{color:#a39a72;}
+.ddon-netcafe-page a:hover{color:#dedddd;}
+.ddon-netcafe-page a:active{color:#dedddd;}
+/*--------------------------------------------------
+html,body,etc
+--------------------------------------------------*/
+.ddon-netcafe-page{overflow:auto;}
+.ddon-netcafe-page{min-width:994px; background:#2a2b1f url(/img/common/img/parts/bg.png) left top repeat; color:#cbcaca;}
+.ddon-netcafe-page img{vertical-align:bottom;}
+/* android クロームで文字が大きくバグ対策 */
+.ddon-netcafe-page h2, .ddon-netcafe-page h3, .ddon-netcafe-page h4, .ddon-netcafe-page p, .ddon-netcafe-page span, .ddon-netcafe-page ul, .ddon-netcafe-page ol, .ddon-netcafe-page dl{max-height:999999px;}
+/*--------------------------------------------------
+#wrapper
+--------------------------------------------------*/
+.ddon-netcafe-page #wrapper{position:relative; width:100%; background:url(/img/common/img/parts/grad_bg.png) left top repeat-x; overflow:hidden;}
+/*--------------------------------------------------
+header
+--------------------------------------------------*/
+/* header */
+.ddon-netcafe-page #header{width:100%; height:39px; background:url(/img/common/img/header/header_bg.png) center repeat-x;}
+.ddon-netcafe-page #header ul{float:left; padding-left:15px;}
+.ddon-netcafe-page #header ul li{float:left; padding:6px 11px 0 0;}
+/* header_img(下層ページ)*/
+.ddon-netcafe-page #header_img{clear:both; position:relative; z-index:5; width:994px; height:170px; margin:-4px auto 0; background:url(/img/common/img/header/header_img01_mini.jpg) center top no-repeat;}
+.ddon-netcafe-page .header_img_In{position:relative; width:994px; height:170px; margin:0 auto; text-align:center}
+
+.ddon-netcafe-page .header_img_In h1{position:absolute; left:29px; top:-29px; z-index:10; width:267px; height:150px; background:url(/img/common/img/logo/logo_ddon_mini.png) left top no-repeat;}
+.ddon-netcafe-page .header_img_In .banner_manual{position:absolute; right:10px; top:-29px; z-index:10;}
+.ddon-netcafe-page .header_img_In .banner_manual a{width:269px; height:97px; background:url(/img/common/img/banner/banner_manual.png) left top;}
+.ddon-netcafe-page .header_img_In .banner_manual a:hover{background-position:left bottom;}
+.ddon-netcafe-page.top .header_img_In .banner_privilege{display:none;}
+.ddon-netcafe-page .header_img_In .banner_beginner{position:absolute; left:67px; bottom:-33px; z-index:10;}
+.ddon-netcafe-page .header_img_In .banner_beginner a{width:299px; height:82px; background:url(/img/common/img/banner/banner_beginner_mini.png) left top no-repeat;}
+.ddon-netcafe-page .header_img_In .banner_beginner a:hover{background-position:left bottom;}
+/* navi_top */
+.ddon-netcafe-page .header_img_In .navi_top{position:absolute; bottom:-32px; left:-11px; right:0; z-index:8; width:1020px; height:65px; background:url(/img/common/img/navi/navi_top_bg.png) left top no-repeat;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top01{position:absolute; left:437px; top:17px;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top01 a{width:168px; height:38px; background:url(/img/common/img/navi/navi_top_btn.png) 0 0;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top01 a:hover{background-position:0 -38px;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top02{position:absolute; left:631px; top:17px;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top02 a{width:175px; height:38px; background:url(/img/common/img/navi/navi_top_btn.png) -195px 0;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top02 a:hover{background-position:-195px -38px;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top03{position:absolute; left:829px; top:17px;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top03 a{width:90px; height:38px; background:url(/img/common/img/navi/navi_top_btn.png) -391px 0;}
+.ddon-netcafe-page .header_img_In .navi_top li.navi_top03 a:hover{background-position:-391px -38px;}
+.ddon-netcafe-page .header_img_In .slideBox{display:none;}
+/* header_img(TOP)*/
+.ddon-netcafe-page.top #header_img{position:relative; clear:both; width:100%; height:601px; margin-top:-4px; background:#000000 url(/img/common/img/header/header_img01.jpg) center top no-repeat;}
+.ddon-netcafe-page.top #header_img:before{content:" "; position:absolute; left:0; bottom:-14px; width:100%; height:14px; background: url(/img/common/img/header/hedaer_img_bg.png) left top repeat-x;}
+.ddon-netcafe-page.top .header_img_In{position:relative; width:994px; height:601px; margin:0 auto; text-align:center;}
+
+.ddon-netcafe-page.top .header_img_In  h1{position:absolute; left:29px; top:-29px; z-index:10; width:381px; height:216px;  background:url(/img/common/img/logo/logo_ddon.png) left top;}
+.ddon-netcafe-page.top .header_img_In .banner_beginner a{width:295px; height:128px; background:url(/img/common/img/banner/banner_beginner.png) left top;}
+.ddon-netcafe-page.top .header_img_In .banner_beginner a:hover{background-position:left bottom;}
+.ddon-netcafe-page.top .header_img_In .banner_privilege{display:block; position:absolute; right:71px; bottom:33px; z-index:10;}
+.ddon-netcafe-page.top .header_img_In .banner_privilege a{width:404px; height:119px; background:url(/img/common/img/banner/banner_privilege.png) left top;}
+.ddon-netcafe-page.top .header_img_In .banner_privilege a:hover{background-position:left bottom;}
+/*--------------------------------------------------
+contents
+--------------------------------------------------*/
+/* header_img(下層ページ)*/
+.ddon-netcafe-page #contents{position:relative; overflow:hidden; width:960px; padding:205px 17px 0; margin:0 auto; margin-top:-170px; background:url(/img/common/img/parts/contents_bg.png) repeat-y;}
+/* header_img(TOP)*/
+.ddon-netcafe-page.top #contents{padding-top:38px; margin-top:0;}
+/*--------------------------------------------------
+search
+--------------------------------------------------*/
+.ddon-netcafe-page .searchFrame{background:#191919;}
+.ddon-netcafe-page .searchFrame #searchMap{position:relative; width:680px; height:396px; background:url(/img/common/img/map/map_bg.jpg) no-repeat;}
+.ddon-netcafe-page .searchFrame #searchMap #hokkaido a{display:block; width:125px; height:195px ;background:url(/img/common/img/map/map_hokkaido.png) no-repeat 0 0; position:absolute; top:24px; right:124px; overflow:hidden; text-indent:100%; white-space:nowrap; }
+.ddon-netcafe-page .searchFrame #searchMap #hokkaido a:hover{background-position:0 -195px;}
+.ddon-netcafe-page .searchFrame #searchMap #hokuriku a{display:block; width:114px; height:87px; background:url(/img/common/img/map/map_hokuriku.png) no-repeat 0 0; position:absolute; top:187px; right:245px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFrame #searchMap #hokuriku a:hover{background-position:0 -87px;}
+.ddon-netcafe-page .searchFrame #searchMap #kantou a{display:block; width:68px; height:64px; background:url(/img/common/img/map/map_kantou.png) no-repeat 0 0; position:absolute; top:220px; right:206px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFrame #searchMap #kantou a:hover{background-position:0 -64px;}
+.ddon-netcafe-page .searchFrame #searchMap #toukai a{display:block; width:94px; height:78px; background:url(/img/common/img/map/map_toukai.png) no-repeat 0 0; position:absolute; top:238px; right:259px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFrame #searchMap #toukai a:hover{background-position:0 -78px;}
+.ddon-netcafe-page .searchFrame #searchMap #kansai a{display:block; width:74px; height:69px; background:url(/img/common/img/map/map_kansai.png) no-repeat 0 0; position:absolute; top:248px; left:283px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFrame #searchMap #kansai a:hover{background-position:0 -69px;}
+.ddon-netcafe-page .searchFrame #searchMap #chugoku a{display:block; width:68px; height:36px; background:url(/img/common/img/map/map_chugoku.png) no-repeat 0 0; position:absolute; top:248px; left:220px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFrame #searchMap #chugoku a:hover{background-position:0 -36px;}
+.ddon-netcafe-page .searchFrame #searchMap #shikoku a{display:block; width:72px; height:36px; background:url(/img/common/img/map/map_shikoku.png) no-repeat 0 0; position:absolute; top:291px; left:215px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFrame #searchMap #shikoku a:hover{background-position:0 -36px;}
+.ddon-netcafe-page .searchFrame #searchMap #kyusyu a{display:block; width:162px; height:81px; background:url(/img/common/img/map/map_kyusyu.png) no-repeat 0 0; position:absolute; top:262px; left:53px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFrame #searchMap #kyusyu a:hover{background-position:0 -81px;}
+
+.ddon-netcafe-page .searchFrame #lean_overlay{position:fixed; z-index:100;  top:0; left:0; height:100%; width:100%; display:none;}
+.ddon-netcafe-page .searchFrame #win{width:419px; height:299px; display:none;}
+.ddon-netcafe-page .searchFrame #win .bg{width:419px; height:299px; margin:0 auto;}
+.ddon-netcafe-page .searchFrame #win .areaname{overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFrame #win .areaBox{width:200px; margin:88px 0 0 225px;}
+.ddon-netcafe-page .searchFrame #win .areaBox p a{display:block; float:left; width:74px; background:url(/img/common/img/map/arrow.png) no-repeat left 50%; padding-left:16px; margin-bottom:18px; font-size:15px; color:#dedddd; text-decoration:none; text-align:left;}
+.ddon-netcafe-page .searchFrame #win .areaBox p a:hover{color:#a39a72;}
+.ddon-netcafe-page .searchFrame .modal_close{position:absolute; top:-9px; right:-9px; display:block; z-index:2; width:27px; height:27px; background: url(/img/common/img/map/modal_close.png); text-indent:100%; white-space:nowrap; cursor:pointer;}
+.ddon-netcafe-page .searchFrame .win01 .bg{background:url(/img/common/img/map/01_bg.png) no-repeat;}
+.ddon-netcafe-page .searchFrame .win02 .bg{background:url(/img/common/img/map/02_bg.png) no-repeat;}
+.ddon-netcafe-page .searchFrame .win03 .bg{background:url(/img/common/img/map/03_bg.png) no-repeat;}
+.ddon-netcafe-page .searchFrame .win04 .bg{background:url(/img/common/img/map/04_bg.png) no-repeat;}
+.ddon-netcafe-page .searchFrame .win05 .bg{background:url(/img/common/img/map/05_bg.png) no-repeat;}
+.ddon-netcafe-page .searchFrame .win06 .bg{background:url(/img/common/img/map/06_bg.png) no-repeat;}
+.ddon-netcafe-page .searchFrame .win07 .bg{background:url(/img/common/img/map/07_bg.png) no-repeat;}
+.ddon-netcafe-page .searchFrame .win08 .bg{background:url(/img/common/img/map/08_bg.png) no-repeat;}
+
+.ddon-netcafe-page .searchFll{position:absolute; top:20px; left:13px; width:390px; height:131px; background:url(/img/common/img/map/search_bg.png) no-repeat; font-size:13px;}
+.ddon-netcafe-page .searchFll select, .ddon-netcafe-page .searchFll input[type="text"]{border-style:none; border:1px solid #5c5b5b; border-radius:3px; -moz-box-shadow: inset 1px 4px 9px -6px rgba(0,0,0,0.5); -webkit-box-shadow: inset 1px 4px 9px -6px rgba(0, 0, 0, 0.5); box-shadow: inset 1px 4px 9px -6px rgba(0,0,0,0.5); outline:none;}
+.ddon-netcafe-page .searchFll select{width:120px; height:24px; margin:32px 0 0 13px;}
+.ddon-netcafe-page .searchFll input[type="text"]{width:222px; height:17px; padding:3px; margin:32px 0 0 8px;}
+.ddon-netcafe-page .searchFll select:focus, .ddon-netcafe-page .searchFll input:focus{border:solid 1px #d5d4d4;}
+.ddon-netcafe-page .searchFll .chk1{position:absolute; top:69px; left:13px;}
+.ddon-netcafe-page .searchFll .chk1 img{margin:0 0 4px -2px;}
+.ddon-netcafe-page .searchFll #sBtnSearch{margin:31px 0 0 4px;}
+.ddon-netcafe-page .searchFll #sBtnSearch a{display:block; width:106px; height:30px; margin:11px auto 13px; background:url(/img/common/img/map/btn_search.png) no-repeat; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.ddon-netcafe-page .searchFll #sBtnSearch a:hover{background-position:0 bottom;}
+
+.ddon-netcafe-page .btn_co_room{position:absolute; right:13px; bottom:20px; width:152px; height:95px;}
+.ddon-netcafe-page .btn_co_room a{background:url(/img/common/img/map/btn_co_room.png) 0 0 no-repeat;}
+.ddon-netcafe-page .btn_co_room a:hover{background-position:0 bottom;}
+/*--------------------------------------------------
+side
+--------------------------------------------------*/
+.ddon-netcafe-page #side{float:left; width:270px; min-height:1040px; margin-bottom:10px; background:#212021 url(/img/common/img/navi/navi_left_bg.png) center bottom no-repeat;}
+.ddon-netcafe-page #side ul.navi_support{padding:0 9px; margin:9px 0 31px;}
+.ddon-netcafe-page #side li.navi_inquiry{margin:4px 0 2px;}
+.ddon-netcafe-page #side li.navi_inquiry a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_inquiry.png) right 0;}
+.ddon-netcafe-page #side li.navi_inquiry a:hover{background-position:left 0;}
+.ddon-netcafe-page #side li.navi_qa a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_qa.png) right 0;}
+.ddon-netcafe-page #side li.navi_qa a:hover{background-position:left 0;}
+.ddon-netcafe-page #side ul.navi_official{padding:0 9px; margin-top:10px;}
+.ddon-netcafe-page #side ul.navi_official li{margin-bottom:5px;}
+.ddon-netcafe-page #side ul.navi_official li.navi_charge{margin:4px 0 2px;}
+.ddon-netcafe-page #side li.navi_charge a{width:252px; height:108px; background:url(/img/common/img/banner/banner_capcharge.jpg) 0 0;}
+.ddon-netcafe-page #side li.navi_charge a:hover{background-position:0 bottom;}
+.ddon-netcafe-page #side ul.navi_sns{padding:0 7px 0 6px; margin-bottom:78px;}
+.ddon-netcafe-page #side ul li.banner{background:#FFFFFF;}
+.ddon-netcafe-page #side ul li.banner a:hover img{filter:alpha(opacity=80); -moz-opacity: 0.8; opacity: 0.8;}
+/*--------------------------------------------------
+main
+--------------------------------------------------*/
+.ddon-netcafe-page #main{float:right; width:680px;}
+/*--------------------------------------------------
+footer
+--------------------------------------------------*/
+.ddon-netcafe-page #footer{overflow:hidden; clear:both; background:#191919;}
+.ddon-netcafe-page #footer .footer_link{overflow:hidden; position:relative; width:100%; height:30px; padding:17px 0 5px;background:#191919; border:1px solid #302f2f;}
+.ddon-netcafe-page #footer .footer_link ul{position:relative;	left:50%; float:left;}
+.ddon-netcafe-page #footer .footer_link ul li{position:relative; left:-50%; float:left; padding:0 15px 0 0;}
+.ddon-netcafe-page #footer .footer_link ul li a{display:block; padding:5px 10px 5px 17px; color:#dedddd; font-size:12px; text-align:left; background:url(/img/common/img/parts/icon_arrow_gray.png) no-repeat center left;}
+.ddon-netcafe-page #footer .footer_link ul li a:hover{color:#a39a72;} 
+
+.ddon-netcafe-page #footer .footer_logo{overflow:hidden; position:relative; width:100%; height:62px; padding:16px 0 25px; background:#191919;}
+.ddon-netcafe-page #footer .footer_logo ul{position:relative;	left:50%; float:left;}
+.ddon-netcafe-page #footer .footer_logo ul li{position:relative; left:-50%; float:left;}
+.ddon-netcafe-page #footer .footer_logo ul li.logo_techno{padding:17px 0 0 55px;}
+
+.ddon-netcafe-page #footer .copyright{padding-bottom:25px; font-size:12px; color:#ffffff; text-align:center;}
+/*--------------------------------------------------
+99.各ページ共通クラス
+--------------------------------------------------*/
+/* 各ページ共通見出し */
+.ddon-netcafe-page #main .sub_title{width:680px; height:47px; margin-top:7px; line-height:40px; background:url(/img/common/img/parts/sub_title.png) no-repeat; text-align:center; font-size:16px;}
+.ddon-netcafe-page #main .sub_title span{position:relative; font-weight:bold; color:#a39a72;}
+.ddon-netcafe-page #main .sub_title span span{display:inline-block; padding-left:5px; vertical-align:bottom; font-size:13px;}
+/* 赤地にオレンジの見出し */
+.ddon-netcafe-page #main .obi_title{width:680px; padding:6px 0; margin-top:15px; background:#3c0312; text-align:center; font-size:15px; color:#f39700;}
+/* 黒い境界線 */
+.ddon-netcafe-page .line_black{overflow:hidden; width:100%; background:url(/img/common/img/parts/parts_line_black.png) bottom left repeat-x;}
+/* 注意 */
+.ddon-netcafe-page .attention{padding:13px 13px 3px 26px; margin:20px; background:#3c0312; border:3px solid #f40442;}
+.ddon-netcafe-page .attention ul{font-size:13px; color:#f40442;}
+.ddon-netcafe-page .attention ul li{position:relative; margin-bottom:7px; line-height:1.4;}
+.ddon-netcafe-page .attention ul li:before{content:"・"; position:absolute; top:-1px; left:-14px; font-weight:bold;}
+.ddon-netcafe-page .attention h3{margin:0 0 10px -10px;}
+/* 画像置換共通 */
+.ddon-netcafe-page a.rolled{display:block; width:100%; height:100%; text-indent:100%; white-space:nowrap; overflow:hidden;}
+/* ページTOPボタン */
+.ddon-netcafe-page .btn_pagetop{position:fixed; bottom:20px; right:20px; z-index:12; width:113px; height:22px;}
+.ddon-netcafe-page .btn_pagetop a{background:url(/img/common/img/parts/btn_pagetop.png) left top;}
+.ddon-netcafe-page .btn_pagetop a:hover{background-position:left bottom;}
+/* MOREボタン */
+.ddon-netcafe-page .btn_more a{display:block; overflow:hidden; width:157px; height:35px; margin:0 auto 12px; background:url(/img/common/img/parts/btn_more.png) 0 0 no-repeat;}
+.ddon-netcafe-page .btn_more a:hover{background-position:right 0;}
+/* GOボタン */
+.ddon-netcafe-page .btn_go a{display:block; overflow:hidden; width:157px; height:35px; margin:0 auto 12px; background:url(/img/common/img/parts/btn_go.png) 0 0 no-repeat;}
+.ddon-netcafe-page .btn_go a:hover{background-position:right 0;}
+/* 詳細ボタン */
+.ddon-netcafe-page .btn_detail a{display:block; overflow:hidden; width:113px; height:38px; background:url(/img/common/img/parts/btn_detail.png) 0 0 no-repeat;}
+.ddon-netcafe-page .btn_detail a:hover{background-position:0 bottom;}
+/* リンク */
+.ddon-netcafe-page .link{display:block; padding-left:13px; margin:3px 0; background:url(/img/common/img/parts/icon_arrow_grayS.png) left 50% no-repeat;}
+.ddon-netcafe-page .link a{border-bottom:1px dotted #a39a72;}
+.ddon-netcafe-page .link a:hover{border-bottom:1px dotted #dedddd;}
+
+/* === top/css/top.css === */
+/*--------------------------------------------------
+top
+--------------------------------------------------*/
+.ddon-netcafe-page.top #main .top_info, .ddon-netcafe-page.top #main .top_events, .ddon-netcafe-page.top #main .top_add{width:680px; margin-bottom:10px; padding-bottom:6px; background:#191919 url(/img/common/img/parts/parts_box_bg.png) center bottom no-repeat; color:#a39a72;}
+.ddon-netcafe-page.top #main .top_add{margin-bottom:0;}
+.ddon-netcafe-page.top #main dl{line-height:1.4rem; padding:10px 13px;}
+.ddon-netcafe-page.top #main  dl a{color:#a39a72;}
+.ddon-netcafe-page.top #main dl a:hover{color:#dfd39c;}
+.ddon-netcafe-page.top #main dt{width:85px; font-size:11px; color:#dadada;}
+.ddon-netcafe-page.top #main dd{margin:-1.4rem 0 10px 85px; font-size:14px;}
+.ddon-netcafe-page.top #main dl span{margin-left:5px; line-height:1; font-size:10px; color:#fc0467;}
+.ddon-netcafe-page.top #main dl span.important{display:inline-block; background:#fc0467; margin:0; padding:2px 5px; font-size:11px; color:#ffffff;}
+/*--------------------------------------------------
+slider
+--------------------------------------------------*/
+.ddon-netcafe-page.top .header_img_In .slideBox{display:none; position:absolute; right:0; bottom:48px; z-index:10; width:622px; height:139px; background:url(/img/common/img/slider/slider_bg.png) 0 0 no-repeat;}
+.ddon-netcafe-page.top .header_img_In .slideBox ul.main{width:550px; height:125px; margin:6px auto 0;}
+.ddon-netcafe-page.top .header_img_In .slideBox ul.main li{position:absolute; width:550px; height:125px;}
+.ddon-netcafe-page.top .header_img_In .slideBox .arrow_l{position:absolute; left:4px; top:4px;}
+.ddon-netcafe-page.top .header_img_In .slideBox .arrow_r{position:absolute; right:4px; top:4px;}
+.ddon-netcafe-page.top .header_img_In .slideBox .arrow_l a{display:block; width:31px; height:129px; background:url(/img/common/img/slider/btn_slide_left.png) 0 0 no-repeat; }
+.ddon-netcafe-page.top .header_img_In .slideBox .arrow_r a{display:block; width:31px; height:129px; background: url(/img/common/img/slider/btn_slide_right.png) 0 0 no-repeat;}
+.ddon-netcafe-page.top .header_img_In .slideBox .arrow_l a:hover, .ddon-netcafe-page.top .header_img_In .slideBox .arrow_r a:hover{background-position:bottom left;}
+.ddon-netcafe-page.top .header_img_In .slideBox ul.slide_navi{margin:12px auto 0; text-align:center;}
+.ddon-netcafe-page.top .header_img_In .slideBox ul.slide_navi li{display:inline-block; clear:both; padding:0 5px;}
+.ddon-netcafe-page.top .header_img_In .slideBox ul.slide_navi li a{display:inline-block; width:15px; height:15px; background: url(/img/common/img/slider/slider_icon.jpg) -15px 0 no-repeat;}
+.ddon-netcafe-page.top .header_img_In .slideBox ul.slide_navi li a:hover{background-position:-30px 0;}
+.ddon-netcafe-page.top .header_img_In .slideBox ul.slide_navi li.select a{background-position:0 0;}
+
+/* === privilege/css/privilege.css === */
+/*--------------------------------------------------
+privilege
+--------------------------------------------------*/
+/* navi */
+.ddon-netcafe-page.privilege .header_img_In .navi_top li.navi_top02 a{background-position:-195px 38px;}
+.ddon-netcafe-page.privilege #side ul.navi_privilege{padding:0 9px; margin-top:9px; background:url(/img/common/img/navi/navi_left_bottom.png) left bottom no-repeat; padding-bottom:18px;}
+.ddon-netcafe-page.privilege #side .navi_privilege li{margin-bottom:2px;}
+.ddon-netcafe-page.privilege #side li.navi_whats_pri a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_whats_privilege.png) 250px 0;}
+.ddon-netcafe-page.privilege #side li.navi_whats_pri a:hover{background-position:0 0;}
+.ddon-netcafe-page.privilege #side li.navi_course a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_course.png) 250px 0;}
+.ddon-netcafe-page.privilege #side li.navi_course a:hover{background-position:0 0;}
+.ddon-netcafe-page.privilege #side li.navi_ticket a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_silverticket.png) 250px 0;}
+.ddon-netcafe-page.privilege #side li.navi_ticket a:hover{background-position:0 0;}
+/* main */
+.ddon-netcafe-page.privilege #main .sub_title span{position:relative; padding-left:12px; font-weight:bold; color:#a39a72;}
+.ddon-netcafe-page.privilege #main .sub_title span span{display:inline-block; padding-left:5px; vertical-align:bottom; font-size:13px;}
+.ddon-netcafe-page.privilege #main .sub_title > span:before{content:url(/img/common/img/parts/icon_coffee.png); position:absolute; top:-2px; left:-12px;}
+.ddon-netcafe-page.privilege #main{width:680px; padding-bottom:6px; background:#191919 url(/img/common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.ddon-netcafe-page.privilege #main .blockSet{overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+.ddon-netcafe-page.privilege #main .blockSet .txt01{float:left; width:504px; padding:13px 16px 20px 20px;}
+.ddon-netcafe-page.privilege #main .blockSet .txt01 span{color:#f39700;}
+.ddon-netcafe-page.privilege #main .blockSet .icon01{padding-top:14px;}
+.ddon-netcafe-page.privilege #main .blockSet .photo01{clear:both; margin-bottom:28px; text-align:center;}
+.ddon-netcafe-page.privilege #main h3.sub_title{margin-bottom:-7px;}
+.ddon-netcafe-page.privilege #main .blockSet .txt02{float:left; width:405px; padding:15px 0 9px 20px;}
+.ddon-netcafe-page.privilege #main .blockSet .txt02 h4{margin-bottom:15px;}
+.ddon-netcafe-page.privilege #main .blockSet .photo02{float:right; width:224px; padding:24px 20px 15px 0;}
+.ddon-netcafe-page.privilege #main .blockSet .photo02 .btn_detail{float:right; margin-bottom:20px;}
+.ddon-netcafe-page.privilege #main .blockSet h3.treasuer{margin-top:25px;}
+.ddon-netcafe-page.privilege #main .blockSet .photo_cl{clear:both; margin:10px 20px 0;}
+.ddon-netcafe-page.privilege #main .privilege_box{padding:13px; margin:13px 20px; background:#212021; border:1px solid #464444; font-size:13px;}
+.ddon-netcafe-page.privilege #main .privilege_box h4{margin-bottom:5px; font-size:14px; font-weight:normal; color:#f39700;}
+.ddon-netcafe-page.privilege #main .privilege_box p{line-height:1.5; font-size:14px;}
+
+/* === shop/css/shop.css === */
+/*--------------------------------------------------
+shop
+--------------------------------------------------*/
+/* navi */
+.ddon-netcafe-page.shop .header_img_In .navi_top li.navi_top03 a{width:90px; height:38px; background:url(/img/common/img/navi/navi_top_btn.png) -391px 38px;}
+.ddon-netcafe-page.shop #side ul.navi_search{padding:0 9px; margin-top:9px; background:url(/img/common/img/navi/navi_left_bottom.png) left bottom no-repeat; padding-bottom:18px;}
+.ddon-netcafe-page.shop #side .navi_search li{margin-bottom:2px;}
+.ddon-netcafe-page.shop #side li.navi_search_list a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_search_list.png) 250px 0;}
+.ddon-netcafe-page.shop #side li.navi_search_list a:hover{background-position:0 0;}
+.ddon-netcafe-page.shop #side li.navi_search_list a{background-position:0 0;}
+/* main */
+.ddon-netcafe-page.shop #main{width:680px; padding-bottom:6px; background:#191919 url(/img/common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.ddon-netcafe-page.shop #main .blockSet{clear:both; width:680px; margin-bottom:10px; line-height:1.5; font-size:14px;}
+.ddon-netcafe-page.shop #main h2 + .blockSet{margin:0;}
+.ddon-netcafe-page.shop #main h3 + p{padding:5px 20px 15px;}
+.ddon-netcafe-page.shop #main .shop_txt01{padding:13px; margin:0 20px; background:#212021; border:1px solid #464444;}
+.ddon-netcafe-page.shop #main .shop_txt01 h4{padding:0 13px 10px 13px; margin:-2px -13px 0; background:url(/img/common/img/parts/parts_line_black.png) bottom left repeat-x; font-size:14px; color:#a5c40f;}
+.ddon-netcafe-page.shop #main .shop_txt01 p{padding-top:8px;}
+.ddon-netcafe-page.shop #main .searchFll{left:20px;}
+.ddon-netcafe-page.shop #main .searchFll .chk1 img{margin:0 0 6px -2px;}
+/* shoplist */
+.ddon-netcafe-page.shop #main #shoplist{margin-top:-10px;}
+.ddon-netcafe-page.shop #main dl.store_list{padding:0 20px; margin:0 auto;}
+/** 店舗情報 */
+.ddon-netcafe-page.shop #main  dl.store_list dd{position:relative; clear:both; margin:0 auto 10px; border:1px solid #464444; font-size:13px; background:#212021; overflow:hidden;}
+.ddon-netcafe-page.shop #main  dl.store_list .store_info{overflow:hidden; clear:both; background:#2d2c2d; font-size:13px;}
+.ddon-netcafe-page.shop #main  dl.store_list .store_info span{float:left; display:block;}
+.ddon-netcafe-page.shop #main  dl.store_list .store_info .addr{float:left; overflow:hidden; width:506px; padding:7px 13px; /*border-right:1px solid #464444;*/}
+.ddon-netcafe-page.shop #main  dl.store_list .store_info .addr span{padding-right:10px;}
+/** 店舗名 */
+.ddon-netcafe-page.shop #main dl.store_list dd h3{overflow:hidden; float:left; padding:7px 13px; font-size:14px; font-weight:normal; color:#a39a72;}
+.ddon-netcafe-page.shop #main dl.store_list dd h3 span{color:#a39a72;}
+/** 店舗名リンク */
+.ddon-netcafe-page.shop #main dl.store_list dd h3 a{color:#a39a72;}
+.ddon-netcafe-page.shop #main dl.store_list dd h3 a:hover{color:#dfd39c;}
+/** 店舗TEL */
+.ddon-netcafe-page.shop #main dl.store_list dd .tel{font-weight:normal; font-size:13px;}
+/** ゲームパッド数 */
+.ddon-netcafe-page.shop #main  dl.store_list .store_info .gamepad{display:none; float:right; font-size:13px; padding:7px 0}
+.ddon-netcafe-page.shop #main  dl.store_list .store_info span.num{padding-right:13px;}
+/** リストアイコン */
+.ddon-netcafe-page.shop #main dl.store_list ul.title_list{float:left; margin-top:8px;}
+.ddon-netcafe-page.shop #main dl.store_list ul.title_list li{float:left; padding:1px 6px 2px; margin:0 7px 0 0;}
+.ddon-netcafe-page.shop #main dl.store_list ul.title_list li.premium{padding:1px 6px 0; background:#990000; font-size:11px; color:#ffffff; line-height:18px;}
+.ddon-netcafe-page.shop #main .shop_icon{padding:13px 20px; font-size:12px;}
+.ddon-netcafe-page.shop #main .shop_icon span{margin-right:7px;}
+.ddon-netcafe-page.shop #main .icon_desc{padding:0px 20px 10px; }
+.ddon-netcafe-page.shop #main .icon_desc span{color: #f39700;}
+/** 検索ページ初期状態 */
+.ddon-netcafe-page.shop #main .nolist{padding: 13px 20px; border: 1px solid #464444; color: #a39a72; font-size: 13px; background: #212021;margin: 20px; text-align: center; display:none;}
+
+/* === shop/css/collaboroom.css === */
+/*--------------------------------------------------
+collaboroom
+--------------------------------------------------*/
+.ddon-netcafe-page.collaboroom{background:#000; background-image:none; color:#fff; font-size:14px; line-height:1.5;}
+.ddon-netcafe-page.collaboroom #wrapper{background:url(/img/shop/img/collaboroom/bg.jpg) center top repeat-y;}
+
+.ddon-netcafe-page.collaboroom .mainImg{position:relative; width:980px; height:450px; margin:-4px auto 0; background:url(/img/shop/img/collaboroom/mainImg.jpg) center top no-repeat;}
+.ddon-netcafe-page.collaboroom .sitelogo{position:absolute; left:0; top:67px;}
+/* 汎用クラス　汎用的に使うタグやクラスの細かい調整で使用する */
+/* padding-top */
+.ddon-netcafe-page.collaboroom .pt10{padding-top:10px;}
+.ddon-netcafe-page.collaboroom .pt20{padding-top:20px;}
+.ddon-netcafe-page.collaboroom .pt30{padding-top:30px;}
+
+/* メインエリア */
+.ddon-netcafe-page.collaboroom .contents{position:relative; width:980px; margin:0 auto; background:url(/img/shop/img/collaboroom/contents_body.jpg) left top repeat;}
+.ddon-netcafe-page.collaboroom .contents:before{position:absolute; top:-31px; left:0; content:" "; width:980px; height:44px; background:url(/img/shop/img/collaboroom/contents_head.png) top center no-repeat;}
+.ddon-netcafe-page.collaboroom .contentsIn{width:960px; margin:0 auto; padding-bottom:10px; background:url(/img/shop/img/collaboroom/contentsIn_body.png) repeat;}
+
+.ddon-netcafe-page.collaboroom .con_box{padding:20px; margin:0 20px 30px; background-color:rgba(8, 8, 10, 0.7); border:1px solid #383835; filter:progid:DXImageTransform.Microsoft.Gradient(GradientType=0,StartColorStr=#B308080a,EndColorStr=#B308080a); overflow:hidden;}
+.ddon-netcafe-page.collaboroom .con_box:not(:target){filter:none;}
+
+.ddon-netcafe-page.collaboroom .lead{padding:17px 0 16px; text-align:center;}
+
+.ddon-netcafe-page.collaboroom .info{padding:30px 30px 10px 30px;}
+.ddon-netcafe-page.collaboroom .info_box{clear:both; padding-bottom:20px; font-size:15px; line-height:1.5; overflow:hidden;}
+.ddon-netcafe-page.collaboroom .info_txtL{float:left; width:458px;}
+.ddon-netcafe-page.collaboroom .info_txtR{float:right; width:458px;}
+.ddon-netcafe-page.collaboroom .info_txtL h3, .ddon-netcafe-page.collaboroom .info_txtR h3{padding-bottom:10px;}
+.ddon-netcafe-page.collaboroom .info_txtL p{padding:0 30px 0 0;}
+.ddon-netcafe-page.collaboroom .info_txtR p{padding:0 0 0 30px;}
+.ddon-netcafe-page.collaboroom .info_photoL{float:left;}
+.ddon-netcafe-page.collaboroom .info_photoR{float:right;}
+
+.ddon-netcafe-page.collaboroom .title{margin-bottom:7px;}
+
+.ddon-netcafe-page.collaboroom .place_txt{float:left; width:380px;}
+.ddon-netcafe-page.collaboroom .place_txt p{padding-top:10px; line-height:1.7;}
+.ddon-netcafe-page.collaboroom .place_photo{float:right;}
+.ddon-netcafe-page.collaboroom .place_photo img{display:inline-block;}
+.ddon-netcafe-page.collaboroom .place_photo img:first-child{margin-right:5px;}
+
+.ddon-netcafe-page.collaboroom .device{display:inline-block; width:404px; height:149px; vertical-align:top; line-height:1.45;}
+.ddon-netcafe-page.collaboroom .deviceR{margin-left:0;}
+.ddon-netcafe-page.collaboroom .device_txt{float:left; width:263px;}
+.ddon-netcafe-page.collaboroom .device .device_txt h4{margin:-6px 0 10px;}
+.ddon-netcafe-page.collaboroom .deviceR .device_txt h4{margin:0 0 15px;}
+.ddon-netcafe-page.collaboroom .device_photo{float:right;}
+
+.ddon-netcafe-page.collaboroom .campaign_txt{margin-top:18px; font-size:15px;}
+.ddon-netcafe-page.collaboroom .campaign_txt dt{display:inline-block; padding:3px 10px 0; border:1px solid #ffcb6f; color:#ffcb6f;}
+.ddon-netcafe-page.collaboroom .campaign_txt dd{margin:10px 0 21px;}
+.ddon-netcafe-page.collaboroom .campaign_list01{width:477px; padding-top:13px; margin-bottom:5px; background:url(/img/shop/img/collaboroom/campaign_photo.png) right 10px no-repeat; color:#fff5a7;}
+.ddon-netcafe-page.collaboroom .campaign_list01 li{padding-bottom:7px;}
+.ddon-netcafe-page.collaboroom .campaign_list02{margin-bottom:-23px; font-size:14px;}
+.ddon-netcafe-page.collaboroom .campaign_list02{padding-bottom:5px; font-size:14px;}
+.ddon-netcafe-page.collaboroom .campaign_list02 a, .ddon-netcafe-page.collaboroom .campaign_list02 a:hover{padding-bottom:1px; border-bottom:1px solid #fff; color:#fff;}
+
+.ddon-netcafe-page.collaboroom .caution_sub_title{padding-left:12px; margin-bottom:5px; background:url(/img/shop/img/collaboroom/icon_arrow.png) left center no-repeat; font-size:15px; font-weight:normal;}
+.ddon-netcafe-page.collaboroom .caution{margin-bottom:13px;}
+.ddon-netcafe-page.collaboroom .caution a, .ddon-netcafe-page.collaboroom .caution a:hover{padding-bottom:1px; border-bottom:1px solid #fff; color:#fff;}
+.ddon-netcafe-page.collaboroom .caution:last-child{margin-bottom:0;}
+.ddon-netcafe-page.collaboroom .caution li{position:relative; padding:0 0 4px 10px;}
+.ddon-netcafe-page.collaboroom .caution li:before{position:absolute; content:"・"; left:-5px; top:0;}
+/* footer */
+.ddon-netcafe-page.collaboroom #footer{width:100%; height:110px; background:#191919;}
+.ddon-netcafe-page.collaboroom #footer .logo_techno{padding:20px 0 20px 0; text-align:center;} 
+.ddon-netcafe-page.collaboroom #footer .copyright{padding-bottom:20px; font-size:12px; color:#ffffff; text-align:center;}
+
+/* === usage/css/usage.css === */
+/*--------------------------------------------------
+usage
+--------------------------------------------------*/
+/* navi */
+.ddon-netcafe-page.usage #side ul.navi_usage{padding:0 9px; margin-top:9px; background:url(/img/common/img/navi/navi_left_bottom.png) left bottom no-repeat; padding-bottom:18px;}
+.ddon-netcafe-page.usage #side .navi_usage li{margin-bottom:2px;}
+.ddon-netcafe-page.usage #side li.navi_whats a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_whats.png) 250px 0;}
+.ddon-netcafe-page.usage #side li.navi_whats a:hover{background-position:0 0;}
+.ddon-netcafe-page.usage #side li.navi_find a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_find.png) 250px 0;}
+.ddon-netcafe-page.usage #side li.navi_find a:hover{background-position:0 0;}
+.ddon-netcafe-page.usage #side li.navi_enter a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_enter.png) 250px 0;}
+.ddon-netcafe-page.usage #side li.navi_enter a:hover{background-position:0 0;}
+.ddon-netcafe-page.usage #side li.navi_play a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_play.png) 250px 0;}
+.ddon-netcafe-page.usage #side li.navi_play a:hover{background-position:0 0;}
+/* main */
+.ddon-netcafe-page.usage #main{width:680px; padding-bottom:6px; background:#191919 url(/img/common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.ddon-netcafe-page.usage #main .blockSet{overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+.ddon-netcafe-page.usage #main{width:680px; padding-bottom:16px; background:#191919 url(/img/common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.ddon-netcafe-page.usage #main .blockSet{overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+.ddon-netcafe-page.usage #main h3 + p{padding:5px 20px 26px;}
+.ddon-netcafe-page.usage #main h3 + p span.link{margin-top:8px;}
+.ddon-netcafe-page.usage #main .blockSet h4{clear:both; width:100%; height:auto; padding:4px 38px 6px; margin:13px -38px 0; line-height:1.4; border:1px solid #0e0e0e; background:#262626 url(/img/common/img/parts/parts_line_black.png) repeat-x left bottom; text-align:center; font-weight:normal; font-size:15px; color:#a39a72;}
+.ddon-netcafe-page.usage #main .blockSet h4 + p{padding:13px 20px 26px;}
+.ddon-netcafe-page.usage #main .blockSet p + p{padding:0 20px 13px; margin-top:-10px;}
+.ddon-netcafe-page.usage #main .blockSet .caution{color:#f39700;}
+.ddon-netcafe-page.usage #main .blockSet .imgBox{margin:26px auto; text-align:center;}
+.ddon-netcafe-page.usage #main .blockSet p.line_black{padding:13px 20px 20px; background-position:top;}
+/*--------------------------------------------------
+whats
+--------------------------------------------------*/
+.ddon-netcafe-page.usage#whats #side li.navi_whats a{background-position:0 0;}
+/*--------------------------------------------------
+find
+--------------------------------------------------*/
+.ddon-netcafe-page.usage#find #side li.navi_find a{background-position:0 0;}
+/*--------------------------------------------------
+enter
+--------------------------------------------------*/
+.ddon-netcafe-page.usage#enter #side li.navi_enter a{background-position:0 0;}
+/*--------------------------------------------------
+play
+--------------------------------------------------*/
+.ddon-netcafe-page.usage#play #side li.navi_play a{background-position:0 0;}
+.ddon-netcafe-page.usage#play #main .blockSet .play_txt01{margin:-8px 0 26px 0;}
+.ddon-netcafe-page.usage#play #main .blockSet .play_txt01 p{padding:13px 20px;}
+.ddon-netcafe-page.usage#play #main .blockSet .play_txt01 p + p{padding:0 20px 13px; margin:0;}
+.ddon-netcafe-page.usage#play #main .blockSet .imgR{float:right; padding:5px 20px 0 20px;}
+.ddon-netcafe-page.usage#play #main .blockSet .caution{margin-top:0;}
+
+.ddon-netcafe-page.usage#play #main .play_box{margin:0 20px 26px; background:#212021; border:1px solid #464444; font-size:13px;}
+.ddon-netcafe-page.usage#play #main .play_box h4{margin:0; padding:8px 0 10px; text-align:center; font-size:14px; font-weight:normal; box-sizing:border-box;}
+.ddon-netcafe-page.usage#play #main .play_box p{padding:10px 20px 13px; line-height:1.6; font-size:14px;}
+
+
+/* === notes/css/notes.css === */
+/*--------------------------------------------------
+notes
+--------------------------------------------------*/
+/* navi */
+.ddon-netcafe-page.notes .header_img_In .navi_top li.navi_top01 a{background-position:0 38px;}
+.ddon-netcafe-page.notes #side ul.navi_notes{padding:0 9px; margin-top:9px; background:url(/img/common/img/navi/navi_left_bottom.png) left bottom no-repeat; padding-bottom:18px;}
+.ddon-netcafe-page.notes #side .navi_notes li{margin-bottom:2px;}
+.ddon-netcafe-page.notes #side li.navi_before a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_before.png) 250px 0;}
+.ddon-netcafe-page.notes #side li.navi_before a:hover{background-position:0 0;}
+.ddon-netcafe-page.notes #side li.navi_inform a{width:250px; height:36px; background:url(/img/common/img/navi/navi_left_inform.png) 250px 0;}
+.ddon-netcafe-page.notes #side li.navi_inform a:hover{background-position:0 0;}
+/* main */
+.ddon-netcafe-page.notes #main{width:680px; padding-bottom:16px; background:#191919 url(/img/common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.ddon-netcafe-page.notes #main .blockSet{overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+.ddon-netcafe-page.notes #main h3 + p{padding:5px 20px 26px;}
+.ddon-netcafe-page.notes #main h3 + p span.link{clear:both; margin-top:8px;}
+/*--------------------------------------------------
+before
+--------------------------------------------------*/
+/* navi */
+.ddon-netcafe-page.notes#before #side li.navi_before a{background-position:0 0;}
+/* main */
+.ddon-netcafe-page.notes#before #main .before_box{margin:0 20px 26px; background:#262526; border:1px solid #464444; font-size:13px;}
+.ddon-netcafe-page.notes#before #main .before_box h4{padding:11px 13px; background:#212021; border-bottom:1px solid #464444; font-size:14px; font-weight:normal; color:#ff9900;}
+.ddon-netcafe-page.notes#before #main .before_box p{padding:11px 13px 12px 13px; font-size:14px;}
+.ddon-netcafe-page.notes#before #main .before_box p + p{margin-top:-16px;}
+.ddon-netcafe-page.notes#before #main .before_box .imgR{float:right; padding-left:13px;}
+/*--------------------------------------------------
+inform
+--------------------------------------------------*/
+/* navi */
+.ddon-netcafe-page.notes#inform #side li.navi_inform a{background-position:0 0;}
+/* main */
+.ddon-netcafe-page.notes#inform #main .inform_box{position:relative; padding:13px 13px 10px 40px; margin:0 20px 26px; background:#212021; border:1px solid #464444; font-size:13px;}
+.ddon-netcafe-page.notes#inform #main .inform_box:before{content:url(/img/notes/img/icon_notes.png); position:absolute; top:13px; left:13px;}
+
+/* === support/css/support.css === */
+/*--------------------------------------------------
+support
+--------------------------------------------------*/
+.ddon-netcafe-page.support #main{width:680px; padding-bottom:6px; background:#191919 url(/img/common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.ddon-netcafe-page.support #main .blockSet{overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+/*--------------------------------------------------
+obstacle
+--------------------------------------------------*/
+.ddon-netcafe-page.support#obstacle #main .blockSet h3.sub_title{width:640px; height:auto; padding:8px 20px 9px; margin:13px 0; line-height:1.4; border:1px solid #0e0e0e; background:#262626 url(/img/common/img/parts/parts_line_black.png) repeat-x left bottom; text-align:center; color:#a39a72;}
+.ddon-netcafe-page.support#obstacle #main h4{position:relative; padding:3px 0 3px 8px; margin:10px 20px 10px; text-align:left; font-size:15px; color:#a39a72; font-weight:bold;}
+.ddon-netcafe-page.support#obstacle #main h4:before{content:" "; position:absolute; top:6px; left:0; width:2px; height:18px; background:#8f8d8e;}
+.ddon-netcafe-page.support#obstacle #main h3 + p{margin:5px 20px 5px;}
+.ddon-netcafe-page.support#obstacle #main p + p{margin:0 20px 20px;}
+.ddon-netcafe-page.support#obstacle #main dl + h4{margin:13px 20px 0 20px;}
+.ddon-netcafe-page.support#obstacle #main h4 + p{padding:0 20px;}
+.ddon-netcafe-page.support#obstacle #main dl{width:680px; padding:13px 0 10px;}
+.ddon-netcafe-page.support#obstacle #main dt{padding:0 20px 3px;}
+.ddon-netcafe-page.support#obstacle #main dd{padding:0 20px 8px;}
+.ddon-netcafe-page.support#obstacle #main dd li{padding-top:5px; font-weight:bold;}
+.ddon-netcafe-page.support#obstacle #main dd .obstacle_txt01{padding:13px 13px 5px 13px; margin-top:13px; border:1px solid #464444; background:#262626;}
+.ddon-netcafe-page.support#obstacle #main dd .obstacle_txt01 p{padding-bottom:8px; margin:0;}
+.ddon-netcafe-page.support#obstacle #main .obstacle_txt02{padding:10px 0 5px;}
+.ddon-netcafe-page.support#obstacle #main .obstacle_txt02 p{padding:0 20px 13px; margin:0;}
+.ddon-netcafe-page.support#obstacle #main .obstacle_banner{margin:8px 0 5px; line-height:2; text-align:center; font-size:13px;}
+/*--------------------------------------------------
+QA
+--------------------------------------------------*/
+/* navi */
+.ddon-netcafe-page.support#QA #side li.navi_qa a{background-position:0 0;}
+/* main */
+.ddon-netcafe-page.support#QA #main h3 + p{padding:5px 20px 20px;}
+.ddon-netcafe-page.support#QA #main dl.qa_list{margin:0 20px 20px; box-shadow:rgba(0, 0, 0, 0.3) -1px 0px 4px 3px; -webkit-box-shadow:rgba(0, 0, 0, 0.3) -1px 0px 4px 3px; -moz-box-shadow:rgba(0, 0, 0, 0.3) -1px 0px 4px 3px; line-height:1.5;}
+.ddon-netcafe-page.support#QA #main dl.qa_list span{color:#a39a72; font-weight:bold;}
+.ddon-netcafe-page.support#QA #main dl.qa_list span.link{font-weight:normal;} 
+.ddon-netcafe-page.support#QA #main .qa_list dt{display:block; padding:10px 13px; border:2px solid #313031; box-shadow:10px 10px 10px rgba(0,0,0,0.9); background:#212021; cursor:pointer;}
+.ddon-netcafe-page.support#QA #main .qa_list dd{padding:8px 13px 13px; background:#2d2c2d;}
+.ddon-netcafe-page.support#QA #main .qa_list dd p{padding-bottom:10px;}
+.ddon-netcafe-page.support#QA #main .qa_list dd p + p{padding-bottom:0}	
+/*--------------------------------------------------
+inquiry
+--------------------------------------------------*/
+/* navi */
+.ddon-netcafe-page.support#inquiry #side li.navi_inquiry a{background-position:0 0;}
+/* main */
+.ddon-netcafe-page.support#inquiry #main .inquiry_box{padding:20px; margin:5px 20px 26px; background:#212021; border:1px solid #464444; font-size:13px;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_box h4{margin-bottom:13px; text-align:center; font-size:14px; font-weight:normal;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_box .inquiry_txt01{padding:3px 0 10px; line-height:1.8; font-size:12px; color:#a5c709;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_box .inquiry_txt02{padding-bottom:8px; font-size:13px;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_box ul{margin-left:-13px; font-size:13px;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_box li{display:inline; margin-left:13px;}
+.ddon-netcafe-page.support#inquiry #main h3 + p{padding:5px 20px 13px;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_txt03{padding:0 20px 13px}
+.ddon-netcafe-page.support#inquiry #main .inquiry_txt04{padding:13px; margin:0 20px; border:1px solid #464444;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_txt04 h4{font-size:14px; font-weight:normal; color:#a5c709;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_txt04 p{margin-top:8px;}
+.ddon-netcafe-page.support#inquiry #main .inquiry_txt04 p span{color:#fc0467;}
+/* form */
+.ddon-netcafe-page.support#inquiry #main table{width:640px; margin:20px auto 20px; border-collapse:collapse; background:#2d2c2d; border:1px solid #464444; font-size:14px;}
+.ddon-netcafe-page.support#inquiry #main table th{width:40%; padding:8px 13px; background:#212021; border:1px solid #464444; text-align:left; vertical-align:middle; font-weight:normal;}
+.ddon-netcafe-page.support#inquiry #main table td{padding:8px 13px; border:1px solid #464444;}
+.ddon-netcafe-page.support#inquiry #main table .required{font-size:12px; color:#fc0467;}
+.ddon-netcafe-page.support#inquiry #main input{padding:5px; border-style:none; border:1px solid #464444; color:#131314;}
+.ddon-netcafe-page.support#inquiry #main input[type="text"]{width:400px;}
+.ddon-netcafe-page.support#inquiry #main input[type="text"], .ddon-netcafe-page.support#inquiry #main textarea{padding:5px; width:400px; box-shadow:rgba(102, 102, 102, 0.8) 0px 0px 9px 0px inset; -webkit-box-shadow:rgba(102, 102, 102, 0.8) 0px 0px 9px 0px inset; -moz-box-shadow:rgba(102, 102, 102, 0.8) 0px 0px 9px 0px inset; border:0;}
+.ddon-netcafe-page.support#inquiry #main input[type="checkbox"]{margin-right:7px;}
+.ddon-netcafe-page.support#inquiry #main input:focus, .ddon-netcafe-page.support#inquiry #main textarea:focus{outline:none;}
+.ddon-netcafe-page.support#inquiry #main input[type="radio"]:focus{border:none;}
+.ddon-netcafe-page.support#inquiry #main input[type="radio"]{margin-left:5px; vertical-align:text-top;}
+.ddon-netcafe-page.support#inquiry #main .radio{line-height:1.8;}
+.ddon-netcafe-page.support#inquiry_complete #main h3 + p{padding:5px 20px 13px;}
+/* submitボタン */
+.ddon-netcafe-page.support#inquiry #main .form_btn{width:440px; padding-bottom:15px; margin:0 auto; text-align:center;}
+.ddon-netcafe-page.support .btn_form{display:inline-block; width:157px; margin:0 30px 12px;}
+.ddon-netcafe-page.support .btn_form a{display:block; overflow:hidden; width:157px; height:35px; background:url(/img/support/img/btn_form.png)0 0;}
+.ddon-netcafe-page.support .btn_form a:hover{background-position:157px 0;}
+.ddon-netcafe-page.support .btn_form span{display:block; line-height:35px; text-align:center; font-size:15px; letter-spacing:0.5em; color:#cbcaca;}
+
+/* === notice/css/notice.css === */
+/*--------------------------------------------------
+notice
+--------------------------------------------------*/
+.ddon-netcafe-page.notice #main{width:680px; padding-bottom:6px; background:#191919 url(/img/common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.ddon-netcafe-page.notice #main .blockSet{overflow:hidden; clear:both; width:680px; margin-bottom:10px; line-height:1.5; font-size:14px; color:#a39a72;}
+.ddon-netcafe-page.notice#notice #main .blockSet{width:640px; padding:13px 20px 25px; margin:0 auto; background:url(/img/common/img/parts/parts_line_black.png) repeat-x left bottom; color:#cbcaca;}
+.ddon-netcafe-page.notice#notice #main .blockSet h3.sub_title{width:100%; height:auto; padding:8px 38px 9px; margin:0 -38px; line-height:1.4; border:1px solid #0e0e0e; background:#262626 url(/img/common/img/parts/parts_line_black.png) repeat-x left bottom; text-align:center; font-weight:normal; color:#a39a72;}
+.ddon-netcafe-page.notice#notice #main .date{margin:13px 0;}
+.ddon-netcafe-page.notice#notice #main .link{margin:20px; font-size:14px;}
+/*--------------------------------------------------
+list
+--------------------------------------------------*/
+/* main */
+.ddon-netcafe-page.notice#notice #main h2 img{max-width:100%;}
+.ddon-netcafe-page.notice#list dl{line-height:1.4rem; padding:13px 13px 5px;}
+.ddon-netcafe-page.notice#list dl a{color:#a39a72;}
+.ddon-netcafe-page.notice#list dl a:hover{color:#dfd39c;}
+.ddon-netcafe-page.notice#list dt{width:85px; font-size:11px; color:#dadada;}
+.ddon-netcafe-page.notice#list dd{margin:-1.4rem 0 15px 85px; font-size:14px;}
+.ddon-netcafe-page.notice#list dl span{margin-left:5px; line-height:1; font-size:10px; color:#fc0467;}
+.ddon-netcafe-page.notice#list #newsPaging{background:url(/img/common/img/parts/parts_line_black.png) left top repeat-x;}
+.ddon-netcafe-page.notice#list #newsPaging li{display:inline-block;}
+.ddon-netcafe-page.notice#list #newsPaging ul{width:680px; text-align:center; padding:25px 0 5px; font-size:12px;}
+.ddon-netcafe-page.notice#list #newsPaging li a, .ddon-netcafe-page.notice#list #newsPaging li span{display:inline-block; padding:2px 6px; margin:0 2px; border:#dadada 1px solid; color:#dadada; cursor:pointer;}
+.ddon-netcafe-page.notice#list #newsPaging li a:hover{background:#565243; border:#dfd39c 1px solid; color:#dfd39c;}
+.ddon-netcafe-page.notice#list #newsPaging li a.current{border:none;}
+.ddon-netcafe-page.notice#list #newsPaging #newsPagingBtnPrev{padding-left:12px; background:url(/img/common/img/parts/icon_arrow_graySprev.png) left 50% no-repeat;}
+.ddon-netcafe-page.notice#list #newsPaging #newsPagingBtnNext{padding-right:12px; background:url(/img/common/img/parts/icon_arrow_grayS.png) right 50% no-repeat;}
+.ddon-netcafe-page.notice#list #newsPaging #newsPagingBtnPrev a, .ddon-netcafe-page.notice#list #newsPaging #newsPagingBtnNext a, .ddon-netcafe-page.notice#list #newsPaging #newsPagingBtnPrev span, .ddon-netcafe-page.notice#list #newsPaging #newsPagingBtnNext span{padding:0; border:none;}
+.ddon-netcafe-page.notice#list #newsPaging #newsPagingBtnPrev a:hover, .ddon-netcafe-page.notice#list #newsPaging #newsPagingBtnNext a:hover{border:none; background-color:inherit;}
+
+/*--------------------------------------------------
+お知らせ本文用公式サイトから運用
+--------------------------------------------------*/
+	.ddon-netcafe-page.notice#notice #main .informationBody{
+		width:640px;
+		padding:15px 0;
+		margin:0 auto;
+		text-align:center;
+	}
+		.ddon-netcafe-page.notice#notice #main .informationBody.pdm0{
+			padding-bottom:0;
+		}
+		.ddon-netcafe-page.notice#notice #main .informationBody.pdt0{
+			padding-top:0;
+		}
+
+	.ddon-netcafe-page.notice#notice #main hr{
+		border: 0;
+		width:100%;
+		height:2px;
+		margin:15px 0;
+		background:url(/img/common/img/parts/parts_line_black.png) repeat-x;
+	}
+
+	.ddon-netcafe-page.notice#notice #main .ttl_gray{
+		font-size:85%;
+		color:#b2b2b2;
+		border:1px solid #b2b2b2;
+		border-width:0 0 0 2px;
+		padding:0 0 0 6px;
+		line-height:100%;
+	}
+
+	.ddon-netcafe-page.notice#notice #main .subttl_gray{
+		font-size:85%;
+		color:#dedcdc;
+		padding:2px 0 0 20px;
+		line-height:110%;
+		background:url(/img/notice/img/parts/_parts_informationArticle_h4.jpg) no-repeat left center;
+	}
+
+	.ddon-netcafe-page.notice#notice #main .ttl_gold{
+		padding:0 0 3px 0;
+		font-size:85%;
+		color:#736d51;
+		text-align:left;
+		font-weight:bold;
+		background:url(/img/notice/img/parts/_parts_border.gif) repeat-x left bottom;
+	}
+
+	.ddon-netcafe-page.notice#notice #main .att{
+		padding-left: 1em;
+		text-indent: -1em;
+	}
+	.ddon-netcafe-page.notice#notice #main .att2{
+		padding-left: 2em;
+		text-indent: -1em;
+	}
+
+	.ddon-netcafe-page.notice#notice #main img{
+		max-width:590px;
+		margin:0 auto 10px;
+	}
+
+	.ddon-netcafe-page.notice#notice #main p{
+		font-size:100%;
+		text-align:left;
+		line-height:160%;
+		margin:0;
+		color:#d5d4d4;
+	}
+	.ddon-netcafe-page.notice#notice #main .block{
+		padding:5px 10px;
+		display:inline-block;
+	}
+
+	.ddon-netcafe-page.notice#notice #main .mb5{margin-bottom:5px;}
+	.ddon-netcafe-page.notice#notice #main .mb10{margin-bottom:10px;}
+	.ddon-netcafe-page.notice#notice #main .mb15{margin-bottom:15px;}
+	.ddon-netcafe-page.notice#notice #main .mb20{margin-bottom:20px;}
+	.ddon-netcafe-page.notice#notice #main .mb25{margin-bottom:25px;}
+
+	.ddon-netcafe-page.notice#notice #main .textL{text-align:left;}
+	.ddon-netcafe-page.notice#notice #main .textR{text-align:right;}
+	.ddon-netcafe-page.notice#notice #main .textC{text-align:center;}
+
+	.ddon-netcafe-page.notice#notice #main p a{
+		color:#a39a72;
+		border:1px dotted #a39a72;
+		border-width:0 0 1px;
+	}
+	.ddon-netcafe-page.notice#notice #main p a:hover{
+		color:#d5d4d4;
+		border:1px dotted #d5d4d4;
+		border-width:0 0 1px;
+	}
+
+	.ddon-netcafe-page.notice#notice #main p.arrow{
+		padding:0 0 0px 15px;
+		line-height:150%;
+		background:url(/img/common/img/parts/_parts_ui_breadcrumb_next.png) no-repeat left center;
+	}
+	.ddon-netcafe-page.notice#notice #main p.circle{
+		padding:7px 0 5px 35px;
+		min-height:24px;
+		vertical-align:middle;
+		color:#a39a72;
+		background:url(/img/common/img/icon/icon_circle.png) no-repeat left center;
+	}
+	.ddon-netcafe-page.notice#notice #main p.cross{
+		padding:7px 0 5px 35px;
+		min-height:24px;
+		display:table-cell;
+		vertical-align:middle;
+		color:#a39a72;
+		background:url(/img/common/img/icon/icon_cross.png) no-repeat left center;
+	}
+
+	.ddon-netcafe-page.notice#notice #main p.question{
+		padding:7px 0 5px 35px;
+		min-height:24px;
+		display:table-cell;
+		vertical-align:middle;
+		color:#a39a72;
+		background:url(/img/common/img/icon/icon_question.png) no-repeat left center;
+	}
+
+	.ddon-netcafe-page.notice .b{font-weight:bold;}
+	.ddon-netcafe-page.notice .s{font-size:85%;}
+	.ddon-netcafe-page.notice .m{font-size:100%;}
+	.ddon-netcafe-page.notice .l{font-size:130%;}
+	.ddon-netcafe-page.notice .xl{font-size:160%;line-height:150%;}
+	.ddon-netcafe-page.notice .note{color:#f30850;}
+	.ddon-netcafe-page.notice .note2{color:#b4d908;}
+	.ddon-netcafe-page.notice .note3{color:#03c1f1;}
+	.ddon-netcafe-page.notice .note4{color:#ff9900;}
+
+	.ddon-netcafe-page.notice#notice #main .note_yellow{color:#feeb9e;}
+	.ddon-netcafe-page.notice#notice #main .note_orange{color:#ffb693;}
+	.ddon-netcafe-page.notice#notice #main .note_red{color:#fc0d56;}
+
+	.ddon-netcafe-page.notice#notice #main table{
+		font-size:14px;
+		margin:0 auto 10px;
+		border:1px solid #464444;
+		border-collapse:collapse;
+	}
+		.ddon-netcafe-page.notice#notice #main table th{
+			background:#181818;
+			border-bottom:1px solid #464444;
+			border-left:1px solid #464444;
+			color:#d5d4d4;
+			font-weight:bold;
+			text-align:center;
+			padding:5px;
+			vertical-align:middle;
+		}
+		.ddon-netcafe-page.notice#notice #main table th.gray{background:#262626;}
+		.ddon-netcafe-page.notice#notice #main table th:first-child{border:none;}
+		.ddon-netcafe-page.notice#notice #main table td{
+			color:#d5d4d4;
+			text-align:left;
+			padding:10px;
+			background:#262626;
+			border:1px solid #464444;
+			vertical-align:middle;
+		}
+		.ddon-netcafe-page.notice#notice #main table th.gray, .ddon-netcafe-page.notice#notice #main table td.gray{
+			padding:10px;
+			background:#262826;
+			vertical-align:middle;
+			color:#d5d4d4;
+		}
+		.ddon-netcafe-page.notice#notice #main table th.black, .ddon-netcafe-page.notice#notice #main table td.black{
+			padding:10px;
+			background:#000;
+			vertical-align:middle;
+			color:#d5d4d4;
+		}
+		.ddon-netcafe-page.notice#notice #main table th.white, .ddon-netcafe-page.notice#notice #main table td.white{
+			padding:10px;
+			background:#d5d4d4;
+			vertical-align:middle;
+			color:#262626;
+		}
+		.ddon-netcafe-page.notice#notice #main table th.yellow{
+			padding:10px;
+			background:#feeb9e;
+			vertical-align:middle;
+			color:#7a6805;
+		}
+		.ddon-netcafe-page.notice#notice #main table td.yellow{
+			padding:10px;
+			background:#fcf7e0;
+			vertical-align:middle;
+			color:#7a6805;
+		}
+		
+		.ddon-netcafe-page.notice#notice #main table th.orange{
+			padding:10px;
+			background:#ffb693;
+			vertical-align:middle;
+			color:#e34e07;
+		}
+		.ddon-netcafe-page.notice#notice #main table td.orange{
+			padding:10px;
+			background:#edc4b1;
+			vertical-align:middle;
+			color:#e34e07;
+		}
+		.ddon-netcafe-page.notice#notice #main table th.red{
+			padding:10px;
+			background:#e67c8d;
+			vertical-align:middle;
+			color:#a90520;
+		}
+		.ddon-netcafe-page.notice#notice #main table td.red{
+			padding:10px;
+			background:#fbcbd3;
+			vertical-align:middle;
+			color:#a90520;
+		}
+		
+		
+		.ddon-netcafe-page.notice#notice #main table td.top{
+			vertical-align:top;
+		}
+		.ddon-netcafe-page.notice#notice #main table.layout, .ddon-netcafe-page.notice#notice #main table.layout th, .ddon-netcafe-page.notice#notice #main td{
+			border:none;
+			background:none;
+			color:#2f0101;
+		}
+
+	.ddon-netcafe-page.notice#notice #main .consoleOnly{display:none;}

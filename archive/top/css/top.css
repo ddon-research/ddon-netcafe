@@ -1,0 +1,31 @@
+@charset "UTF-8";
+/*--------------------------------------------------
+top
+--------------------------------------------------*/
+#main .top_info,
+#main .top_events,
+#main .top_add {width:680px; margin-bottom:10px; padding-bottom:6px; background:#191919 url(../../Common/img/parts/parts_box_bg.png) center bottom no-repeat; color:#a39a72;}
+#main .top_add {margin-bottom:0;}
+.top #main dl {line-height:1.4rem; padding:10px 13px;}
+.top #main  dl a {color:#a39a72;}
+.top #main dl a:hover {color:#dfd39c;}
+.top #main dt {width:85px; font-size:11px; color:#dadada;}
+.top #main dd {margin:-1.4rem 0 10px 85px; font-size:14px;}
+.top #main dl span {margin-left:5px; line-height:1; font-size:10px; color:#fc0467;}
+.top #main dl span.important {display:inline-block; background:#fc0467; margin:0; padding:2px 5px; font-size:11px; color:#ffffff;}
+/*--------------------------------------------------
+slider
+--------------------------------------------------*/
+.header_img_In .slideBox {display:none; position:absolute; right:0; bottom:48px; z-index:10; width:622px; height:139px; background:url(../../Common/img/slider/slider_bg.png) 0 0 no-repeat;}
+.header_img_In .slideBox ul.main {width:550px; height:125px; margin:6px auto 0;}
+.header_img_In .slideBox ul.main li {position:absolute; width:550px; height:125px;}
+.header_img_In .slideBox .arrow_l {position:absolute; left:4px; top:4px;}
+.header_img_In .slideBox .arrow_r {position:absolute; right:4px; top:4px;}
+.header_img_In .slideBox .arrow_l a {display:block; width:31px; height:129px; background:url(../../Common/img/slider/btn_slide_left.png) 0 0 no-repeat; }
+.header_img_In .slideBox .arrow_r a {display:block; width:31px; height:129px; background: url(../../Common/img/slider/btn_slide_right.png) 0 0 no-repeat;}
+.header_img_In .slideBox .arrow_l a:hover,.header_img_In .slideBox .arrow_r a:hover {background-position:bottom left;}
+.header_img_In .slideBox ul.slide_navi {margin:12px auto 0; text-align:center;}
+.header_img_In .slideBox ul.slide_navi li {display:inline-block; clear:both; padding:0 5px;}
+.header_img_In .slideBox ul.slide_navi li a {display:inline-block; width:15px; height:15px; background: url(../../Common/img/slider/slider_icon.jpg) -15px 0 no-repeat;}
+.header_img_In .slideBox ul.slide_navi li a:hover {background-position:-30px 0;}
+.header_img_In .slideBox ul.slide_navi li.select a {background-position:0 0;}

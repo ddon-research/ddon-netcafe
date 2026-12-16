@@ -1,0 +1,51 @@
+@charset "UTF-8";
+/*--------------------------------------------------
+shop
+--------------------------------------------------*/
+/* navi */
+.header_img_In .navi_top li.navi_top03 a {width:90px; height:38px; background:url(../../Common/img/navi/navi_top_btn.png) -391px 38px;}
+#side ul.navi_search {padding:0 9px; margin-top:9px; background:url(../../Common/img/navi/navi_left_bottom.png) left bottom no-repeat; padding-bottom:18px;}
+#side .navi_search li {margin-bottom:2px;}
+#side li.navi_search_list a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_search_list.png) 250px 0;}
+#side li.navi_search_list a:hover {background-position:0 0;}
+.shop #side li.navi_search_list a {background-position:0 0;}
+/* main */
+.shop #main {width:680px; padding-bottom:6px; background:#191919 url(../../Common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.shop #main .blockSet {clear:both; width:680px; margin-bottom:10px; line-height:1.5; font-size:14px;}
+.shop #main h2 + .blockSet {margin:0;}
+.shop #main h3 + p {padding:5px 20px 15px;}
+.shop #main .shop_txt01 {padding:13px; margin:0 20px; background:#212021; border:1px solid #464444;}
+.shop #main .shop_txt01 h4 {padding:0 13px 10px 13px; margin:-2px -13px 0; background:url(../../Common/img/parts/parts_line_black.png) bottom left repeat-x; font-size:14px; color:#a5c40f;}
+.shop #main .shop_txt01 p {padding-top:8px;}
+.shop #main .searchFll {left:20px;}
+.shop #main .searchFll .chk1 img {margin:0 0 6px -2px;}
+/* shoplist */
+.shop #main #shoplist {margin-top:-10px;}
+.shop #main dl.store_list {padding:0 20px; margin:0 auto;}
+/** 店舗情報 */
+.shop #main  dl.store_list dd {position:relative; clear:both; margin:0 auto 10px; border:1px solid #464444; font-size:13px; background:#212021; overflow:hidden;}
+.shop #main  dl.store_list .store_info {overflow:hidden; clear:both; background:#2d2c2d; font-size:13px;}
+.shop #main  dl.store_list .store_info span {float:left; display:block;}
+.shop #main  dl.store_list .store_info .addr {float:left; overflow:hidden; width:506px; padding:7px 13px; /*border-right:1px solid #464444;*/}
+.shop #main  dl.store_list .store_info .addr span {padding-right:10px;}
+/** 店舗名 */
+.shop #main dl.store_list dd h3 {overflow:hidden; float:left; padding:7px 13px; font-size:14px; font-weight:normal; color:#a39a72;}
+.shop #main dl.store_list dd h3 span {color:#a39a72;}
+/** 店舗名リンク */
+.shop #main dl.store_list dd h3 a{color:#a39a72;}
+.shop #main dl.store_list dd h3 a:hover{color:#dfd39c;}
+/** 店舗TEL */
+.shop #main dl.store_list dd .tel {font-weight:normal; font-size:13px;}
+/** ゲームパッド数 */
+.shop #main  dl.store_list .store_info .gamepad {display:none; float:right; font-size:13px; padding:7px 0}
+.shop #main  dl.store_list .store_info span.num {padding-right:13px;}
+/** リストアイコン */
+.shop #main dl.store_list ul.title_list {float:left; margin-top:8px;}
+.shop #main dl.store_list ul.title_list li {float:left; padding:1px 6px 2px; margin:0 7px 0 0;}
+.shop #main dl.store_list ul.title_list li.premium {padding:1px 6px 0; background:#990000; font-size:11px; color:#ffffff; line-height:18px;}
+.shop #main .shop_icon {padding:13px 20px; font-size:12px;}
+.shop #main .shop_icon span {margin-right:7px;}
+.shop #main .icon_desc {padding:0px 20px 10px; }
+.shop #main .icon_desc span {color: #f39700;}
+/** 検索ページ初期状態 */
+.shop #main .nolist {padding: 13px 20px; border: 1px solid #464444; color: #a39a72; font-size: 13px; background: #212021;margin: 20px; text-align: center; display:none;}

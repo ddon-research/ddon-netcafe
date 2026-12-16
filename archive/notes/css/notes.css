@@ -1,0 +1,36 @@
+@charset "UTF-8";
+/*--------------------------------------------------
+notes
+--------------------------------------------------*/
+/* navi */
+.notes .header_img_In .navi_top li.navi_top01 a {background-position:0 38px;}
+#side ul.navi_notes {padding:0 9px; margin-top:9px; background:url(../../Common/img/navi/navi_left_bottom.png) left bottom no-repeat; padding-bottom:18px;}
+#side .navi_notes li {margin-bottom:2px;}
+#side li.navi_before a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_before.png) 250px 0;}
+#side li.navi_before a:hover {background-position:0 0;}
+#side li.navi_inform a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_inform.png) 250px 0;}
+#side li.navi_inform a:hover {background-position:0 0;}
+/* main */
+.notes #main {width:680px; padding-bottom:16px; background:#191919 url(../../Common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.notes #main .blockSet {overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+.notes #main h3 + p {padding:5px 20px 26px;}
+.notes #main h3 + p span.link {clear:both; margin-top:8px;}
+/*--------------------------------------------------
+before
+--------------------------------------------------*/
+/* navi */
+#before #side li.navi_before a {background-position:0 0;}
+/* main */
+#before #main .before_box {margin:0 20px 26px; background:#262526; border:1px solid #464444; font-size:13px;}
+#before #main .before_box h4 {padding:11px 13px; background:#212021; border-bottom:1px solid #464444; font-size:14px; font-weight:normal; color:#ff9900;}
+#before #main .before_box p {padding:11px 13px 12px 13px; font-size:14px;}
+#before #main .before_box p + p {margin-top:-16px;}
+#before #main .before_box .imgR {float:right; padding-left:13px;}
+/*--------------------------------------------------
+inform
+--------------------------------------------------*/
+/* navi */
+#inform #side li.navi_inform a {background-position:0 0;}
+/* main */
+#inform #main .inform_box {position:relative; padding:13px 13px 10px 40px; margin:0 20px 26px; background:#212021; border:1px solid #464444; font-size:13px;}
+#inform #main .inform_box:before {content:url(../img/icon_notes.png); position:absolute; top:13px; left:13px;}

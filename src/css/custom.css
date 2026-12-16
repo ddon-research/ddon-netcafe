@@ -1,0 +1,473 @@
+/* DDON Official Certified Net Cafe preservation theme */
+:root {
+  --ifm-color-primary: #a39a72;
+  --ifm-color-primary-dark: #958b62;
+  --ifm-color-primary-darker: #8c835c;
+  --ifm-color-primary-darkest: #736c4c;
+  --ifm-color-primary-light: #ada584;
+  --ifm-color-primary-lighter: #b3ab8c;
+  --ifm-color-primary-lightest: #c3bda3;
+  --ifm-font-family-base: "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, sans-serif;
+  --ifm-background-color: transparent;
+  --ifm-navbar-height: 60px;
+  --pm-serif: 'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'MS PMincho', serif;
+  --pm-gold: #a39a72;
+  --pm-text-light: #dad7d7;
+}
+
+/* ---- Season 3 backdrop (matching ddon-members / ddon-starting) ---- */
+html {
+  background: url(/assets/common.jpg) no-repeat center top #dcdcdc;
+  background-size: max(100%, 1920px) auto;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hide Docusaurus left doc sidebar since this site preserves the full-width portal layout */
+aside.theme-doc-sidebar-container { display: none !important; }
+main[class*="docMainContainer"] { max-width: 100% !important; width: 100% !important; padding: 0 !important; }
+.container.padding-top--md.padding-bottom--lg { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+.row, .col { margin: 0 !important; padding: 0 !important; }
+button[class*="backToTopButton"] { display: none !important; }
+
+/* ---- language switcher dropdown matching Season 3 nav dropdowns ---- */
+.navbar .dropdown__menu {
+  min-width: 150px;
+  padding: 0;
+  margin: 0;
+  background: #191919;
+  border: 1px solid #343334;
+  border-radius: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.75);
+  z-index: 250;
+}
+.navbar .dropdown__menu li { border-bottom: 1px solid #2b2a28; margin: 0; }
+.navbar .dropdown__menu li:last-child { border-bottom: 0; }
+.navbar .dropdown__link {
+  display: block;
+  padding: 10px 18px;
+  margin: 0;
+  border-radius: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #dad7d7;
+  background: transparent;
+}
+.navbar .dropdown__link:hover {
+  background: #2f2e2b;
+  color: #fff;
+  text-decoration: none;
+}
+.navbar .dropdown__link--active,
+.navbar .dropdown__link--active:hover {
+  background: #26241f;
+  color: #fffaf0;
+  font-weight: bold;
+}
+
+/* ---- Season 3 global navigation (matching ddon-members / ddon-starting) ---- */
+.pm-header-wrap {
+  position: relative;
+  z-index: 200;
+  width: 100%;
+  max-width: 1017px;
+  min-height: 88px;
+  margin: 23px auto 0;
+  background: url(/assets/_parts_ui_globalnavi_bg2.png) no-repeat center top;
+}
+.navbar {
+  position: relative;
+  background: transparent;
+  box-shadow: none;
+  height: 60px;
+  padding: 0;
+}
+.navbar__inner {
+  max-width: 960px;
+  height: 60px;
+  margin: 0 auto;
+  padding: 10px 28px 0;
+  background: none;
+}
+.navbar__items { height: 100%; }
+.navbar__item { padding: 0; }
+.gnavi-tab,
+.navbar__link.gnavi-tab {
+  display: block;
+  padding: 0 11px;
+  font-family: var(--pm-serif);
+  font-size: 13.5px;
+  font-weight: bold;
+  line-height: 46px;
+  letter-spacing: 0.02em;
+  color: #a8a291;
+  text-shadow: 0 0 2px #000, 0 1px 1px #000;
+  background: url(/assets/_parts_ui_globalnavi_border.png) no-repeat right center;
+  white-space: nowrap;
+}
+.gnavi-tab svg[class*="iconExternalLink"] { display: none; }
+.navbar__link.gnavi-current,
+.navbar__link.gnavi-current:hover {
+  color: #fffaf0;
+  text-shadow: 0 0 6px rgba(255, 232, 165, 0.95), 0 0 12px rgba(212, 162, 54, 0.85), 0 1px 1px #000;
+  position: relative;
+}
+.navbar__link.gnavi-current::after {
+  content: '';
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  bottom: 4px;
+  height: 2px;
+  background: radial-gradient(ellipse at center, #fff0bd 0%, rgba(232, 198, 110, 0.65) 45%, rgba(232, 198, 110, 0) 75%);
+}
+.navbar__link.gnavi-simple,
+.navbar__items--right .navbar__link {
+  font-size: 13px;
+  color: #c9c09a;
+  background: none;
+}
+.navbar__link.gnavi-simple:hover,
+.navbar__items--right .navbar__link:hover {
+  color: #fff;
+  text-decoration: none;
+}
+a.gnavi-tab, a.gnavi-tab:hover { text-decoration: none; }
+a.gnavi-tab:hover { color: #fffaf0; }
+
+/* ---- global nav dropdowns (2-level) ---- */
+.pm-gnavi-shop { position: relative; }
+.pm-gnavi-shop-menu,
+.pm-gnavi-shop-sub {
+  display: none;
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 230px;
+  background: #191919;
+  border: 1px solid #343334;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.75);
+  z-index: 250;
+}
+.pm-gnavi-shop-menu { left: 0; top: 48px; }
+.pm-gnavi-shop.is-open > .pm-gnavi-shop-menu,
+.pm-gnavi-shop:hover > .pm-gnavi-shop-menu { display: block; }
+.pm-gnavi-shop-item { position: relative; border-bottom: 1px solid #2b2a28; }
+.pm-gnavi-shop-item:last-child { border-bottom: 0; }
+.pm-gnavi-shop-label,
+.pm-gnavi-shop-menu a {
+  display: block;
+  padding: 10px 28px 10px 18px;
+  color: #dad7d7;
+  font-size: 13px;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.pm-gnavi-shop-item.has-children > .pm-gnavi-shop-label {
+  background: url(/assets/_parts_ui_breadcrumb_next.png) no-repeat right 14px center;
+}
+.pm-gnavi-shop-item:hover > .pm-gnavi-shop-label,
+.pm-gnavi-shop-menu a:hover {
+  background-color: #2f2e2b;
+  color: #fff;
+  text-decoration: none;
+}
+.pm-gnavi-shop-item.has-children:hover > .pm-gnavi-shop-label {
+  background-image: url(/assets/_parts_ui_breadcrumb_next.png);
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+.pm-gnavi-shop-sub {
+  left: 100%;
+  top: -1px;
+  min-width: 250px;
+  max-height: 75vh;
+  overflow-y: auto;
+}
+.pm-gnavi-shop-item.has-children:hover > .pm-gnavi-shop-sub { display: block; }
+.pm-gnavi-shop-sub li { border-bottom: 1px solid #2b2a28; }
+.pm-gnavi-shop-sub li:last-child { border-bottom: 0; }
+
+/* ---- Breadcrumbs ---- */
+.pm-crumbs {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 930px;
+  margin: 0 auto;
+  padding: 3px 28px 5px;
+  line-height: 20px;
+  font-size: 12px;
+  position: relative;
+}
+.pm-crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pm-crumbs li { color: #dad7d7; }
+.pm-crumbs li + li::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 10px;
+  margin: 0 10px 0 12px;
+  background: url(/assets/_parts_ui_globalnavi_pankuzu_arrow.png) no-repeat center;
+}
+.pm-crumbs li:not(:last-child) span,
+.pm-crumbs a { color: var(--pm-gold); text-decoration: none; }
+.pm-crumbs a:hover { color: #fff; text-decoration: underline; }
+.pm-crumbs li:only-child span { color: var(--pm-gold); }
+
+/* ---- Capture date footer ---- */
+.pm-meta {
+  background: #11100e;
+  border-top: 1px solid #352e22;
+  padding: 12px 16px;
+  text-align: center;
+}
+.pm-dates {
+  margin: 0;
+  font-size: 12px;
+  color: #9e9682;
+}
+.pm-dates a { color: #dfd4b2; text-decoration: underline; }
+
+/* ---- Mandragora scroll-to-top button ---- */
+#pageTopBtn {
+  position: fixed;
+  bottom: 25px;
+  right: -120px;
+  width: 94px;
+  height: 100px;
+  z-index: 200;
+  transition: right 0.2s linear;
+}
+#pageTopBtn.is-visible { right: 10px; }
+.pm-pagetop {
+  display: block;
+  width: 94px;
+  height: 100px;
+  padding: 0;
+  border: 0;
+  background: url(/assets/mandragora_pagetop.png) no-repeat top left;
+  cursor: pointer;
+}
+.pm-pagetop:hover { background-position: bottom left; }
+@media screen and (max-width: 679px) { #pageTopBtn { display: none; } }
+
+/* ---- Net Cafe ported container adjustments ---- */
+.ddon-netcafe-page {
+  min-width: 0 !important;
+  overflow-x: auto;
+  box-sizing: content-box;
+}
+.ddon-netcafe-page * {
+  box-sizing: content-box;
+}
+.ddon-netcafe-page .netcafe-extra,
+.ddon-netcafe-page .netcafe-extra * {
+  box-sizing: border-box;
+}
+.ddon-netcafe-page #wrapper {
+  min-width: 994px;
+  padding-top: 30px;
+}
+.ddon-netcafe-page.collaboroom #wrapper {
+  padding-top: 4px;
+}
+.ddon-netcafe-page img {
+  max-width: none;
+}
+.ddon-netcafe-page.notice#notice #main img {
+  max-width: 590px;
+  height: auto;
+}
+.ddon-netcafe-page .header_img_In h1,
+.ddon-netcafe-page .header_img_In h1 a {
+  margin: 0;
+  padding: 0;
+  font-size: 0;
+}
+.ddon-netcafe-page #main h2,
+.ddon-netcafe-page #side h2 {
+  margin: 0;
+  padding: 0;
+}
+.ddon-netcafe-page #footer {
+  margin-top: 24px;
+}
+
+/* ---- Missing image badge (matching ddon-members) ---- */
+.missing-img {
+  display: inline-block;
+  color: #9c9586;
+  font-size: 85%;
+  border: 1px dashed #555;
+  padding: 2px 8px;
+  margin: 3px 2px;
+  background: rgba(20, 20, 20, 0.7);
+  border-radius: 3px;
+}
+
+/* ---- YouTube embed ---- */
+.netcafe-yt {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  margin: 12px auto;
+  background: #000;
+  border: 1px solid #464444;
+}
+.netcafe-yt iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ---- Archive interactive extras (.netcafe-extra) ---- */
+.netcafe-extra {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #d5d4d4;
+}
+.netcafe-search-bar {
+  margin: 10px 20px 14px;
+  padding: 12px 14px;
+  background: #212021;
+  border: 1px solid #464444;
+}
+.netcafe-quick-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.netcafe-quick-btns button,
+.netcafe-pager button {
+  padding: 5px 12px;
+  background: #2b2926;
+  color: #dfd4b2;
+  border: 1px solid #6b6148;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.netcafe-quick-btns button:hover,
+.netcafe-pager button:hover:not(:disabled) {
+  background: #3d382f;
+  color: #fff;
+}
+.netcafe-quick-btns button.is-active {
+  background: #564c34;
+  border-color: #a39a72;
+  color: #fffaf0;
+  font-weight: bold;
+}
+.netcafe-pager button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.netcafe-archive-note {
+  margin: 4px 0 0;
+  color: #b7b19f;
+}
+.netcafe-archive-note.is-warn {
+  color: #f0b36a;
+}
+.netcafe-pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 14px 20px;
+  padding: 8px 0;
+}
+.netcafe-notice-archive {
+  margin: 20px 20px 10px;
+  padding: 14px 16px;
+  background: #212021;
+  border: 1px solid #464444;
+}
+.netcafe-notice-archive-head h4 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #a39a72;
+}
+.netcafe-notice-archive-head p {
+  margin: 0 0 10px;
+  font-size: 12px;
+  color: #b7b19f;
+}
+.netcafe-notice-archive-head input[type="search"] {
+  width: 100%;
+  padding: 6px 10px;
+  background: #151515;
+  color: #eee;
+  border: 1px solid #555;
+  border-radius: 3px;
+  font-size: 13px;
+}
+.netcafe-notice-archive-list {
+  margin: 12px 0 0 !important;
+  padding: 0 !important;
+}
+.netcafe-stub-banner {
+  margin: 16px 20px;
+  padding: 16px 18px;
+  background: #212021;
+  border: 1px solid #6b6148;
+  color: #dfd4b2;
+}
+.netcafe-stub-banner h4 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  color: #f39700;
+}
+.netcafe-stub-banner p {
+  margin: 0 0 8px;
+}
+
+/* ---- Legacy unarchived microsites (campaign/mvsd1602, entry/ddon1511) ---- */
+.ddon-netcafe-page.mvsd1602 #contents,
+.ddon-netcafe-page.dd-on_form #contents {
+  margin-top: 0;
+  padding: 24px 24px 32px;
+  background: #191919;
+  border: 1px solid #464444;
+}
+.ddon-netcafe-page.mvsd1602 .mainImg,
+.ddon-netcafe-page.dd-on_form #mainImg {
+  width: 960px;
+  margin: 0 auto 16px;
+  padding: 16px 20px;
+  background: #212021;
+  border: 1px solid #464444;
+  text-align: center;
+}
+.ddon-netcafe-page.mvsd1602 .navi li {
+  display: inline-block;
+  margin: 8px 12px 8px 0;
+}
+
+/* Prevent wrapped EN h3.sub_title from overlapping adjacent banner below */
+html[lang="en"] .ddon-netcafe-page.privilege #main h3.sub_title {
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+html[lang="en"] .ddon-netcafe-page.privilege #main .blockSet h3.treasuer span span {
+  display: inline-block;
+  padding-left: 4px;
+}

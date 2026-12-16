@@ -1,0 +1,34 @@
+@charset "utf-8";
+/*--------------------------------------------------
+privilege
+--------------------------------------------------*/
+/* navi */
+.privilege .header_img_In .navi_top li.navi_top02 a {background-position:-195px 38px;}
+#side ul.navi_privilege {padding:0 9px; margin-top:9px; background:url(../../Common/img/navi/navi_left_bottom.png) left bottom no-repeat; padding-bottom:18px;}
+#side .navi_privilege li {margin-bottom:2px;}
+#side li.navi_whats_pri a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_whats_privilege.png) 250px 0;}
+#side li.navi_whats_pri a:hover {background-position:0 0;}
+#side li.navi_course a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_course.png) 250px 0;}
+#side li.navi_course a:hover {background-position:0 0;}
+#side li.navi_ticket a {width:250px; height:36px; background:url(../../Common/img/navi/navi_left_silverticket.png) 250px 0;}
+#side li.navi_ticket a:hover {background-position:0 0;}
+/* main */
+.privilege #main .sub_title span {position:relative; padding-left:12px; font-weight:bold; color:#a39a72;}
+.privilege #main .sub_title span span {display:inline-block; padding-left:5px; vertical-align:bottom; font-size:13px;}
+.privilege #main .sub_title > span:before {content:url(../../Common/img/parts/icon_coffee.png); position:absolute; top:-2px; left:-12px;}
+.privilege #main {width:680px; padding-bottom:6px; background:#191919 url(../../Common/img/parts/parts_box_bg.png) center bottom no-repeat;}
+.privilege #main .blockSet {overflow:hidden; clear:both; line-height:1.5; font-size:14px; color:#cbcaca;}
+.privilege #main .blockSet .txt01 {float:left; width:504px; padding:13px 16px 20px 20px;}
+.privilege #main .blockSet .txt01 span {color:#f39700;}
+.privilege #main .blockSet .icon01 {padding-top:14px;}
+.privilege #main .blockSet .photo01 {clera:both; margin-bottom:28px; text-align:center;}
+.privilege #main h3.sub_title {margin-bottom:-7px;}
+.privilege #main .blockSet .txt02 {float:left; width:405px; padding:15px 0 9px 20px;}
+.privilege #main .blockSet .txt02 h4 {margin-bottom:15px;}
+.privilege #main .blockSet .photo02 {float:right; width:224px; padding:24px 20px 15px 0;}
+.privilege #main .blockSet .photo02 .btn_detail {float:right; margin-bottom:20px;}
+.privilege #main .blockSet h3.treasuer {margin-top:25px;}
+.privilege #main .blockSet .photo_cl {clear:both; margin:10px 20px 0;}
+.privilege #main .privilege_box {padding:13px; margin:13px 20px; background:#212021; border:1px solid #464444; font-size:13px;}
+.privilege #main .privilege_box h4 {margin-bottom:5px; font-size:14px; font-weight:normal; color:#f39700;}
+.privilege #main .privilege_box p {line-height:1.5; font-size:14px;}

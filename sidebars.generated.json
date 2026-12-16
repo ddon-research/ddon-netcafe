@@ -1,0 +1,637 @@
+{
+  "netcafe": [
+    {
+      "type": "doc",
+      "id": "index",
+      "label": "公認ネットカフェ TOP"
+    },
+    {
+      "type": "doc",
+      "id": "privilege",
+      "label": "公認ネットカフェ特典"
+    },
+    {
+      "type": "category",
+      "label": "店舗検索",
+      "collapsed": false,
+      "items": [
+        {
+          "type": "doc",
+          "id": "shop/list",
+          "label": "店舗検索"
+        },
+        {
+          "type": "doc",
+          "id": "shop/collaboroom",
+          "label": "コラボルーム"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "利用方法・ご注意",
+      "collapsed": false,
+      "items": [
+        {
+          "type": "doc",
+          "id": "usage/play",
+          "label": "プレイ開始"
+        },
+        {
+          "type": "doc",
+          "id": "notes/before",
+          "label": "プレイ前のご注意"
+        },
+        {
+          "type": "doc",
+          "id": "notes/inform",
+          "label": "お知らせ・注意事項"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "サポート",
+      "collapsed": false,
+      "items": [
+        {
+          "type": "doc",
+          "id": "support/obstacle",
+          "label": "障害発生時のお願い"
+        },
+        {
+          "type": "doc",
+          "id": "support/QA",
+          "label": "Q&A"
+        },
+        {
+          "type": "doc",
+          "id": "support/inquiry",
+          "label": "お問い合わせ"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "お知らせ",
+      "collapsed": false,
+      "items": [
+        {
+          "type": "doc",
+          "id": "notice/list",
+          "label": "お知らせ一覧"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2227",
+          "label": "2019/07/04 『ドラゴンズドグマ オンライン』サービス終了のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2226",
+          "label": "2019/06/20 [6月27日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2225",
+          "label": "2019/06/18 【追記】[6月18日 10:00 ～ 13:45]臨時メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2224",
+          "label": "2019/05/23 [5月30日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2223",
+          "label": "2019/04/25 【ゴールデンウィーク限定】PayNetCafe装備アイテム復刻セール"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2222",
+          "label": "2019/04/18 [5月9日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2221",
+          "label": "2019/04/04 シーズン3.4追加パッチ情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2220",
+          "label": "2019/03/20 限定武器「オーフリングボウ【柳緑】」プレゼントキャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2219",
+          "label": "2019/03/14 [3月20日(水)実施]定期メンテナンス日時変更のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2218",
+          "label": "2019/03/06 [11:25終了] 3月6日 COGシステムメンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2217",
+          "label": "2019/02/28 [15:00まで延長]2月28日(木)定期メンテナンス時間変更のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2216",
+          "label": "2019/02/21 [2月28日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2214",
+          "label": "2019/02/12 【実施時間変更】2月14日COGシステムメンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2213",
+          "label": "2019/01/17 [1月24日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2204",
+          "label": "2018/12/06 シーズン3.4アップデート情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2203",
+          "label": "2018/12/06 【限定グッズがもらえる】インターネットカフェ「DiCE」コラボキャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2202",
+          "label": "2018/12/03 12月6日 シーズン3.4アップデートメンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2201",
+          "label": "2018/11/15 [11月22日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2191",
+          "label": "2018/08/16 シーズン3.3アップデート情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2190",
+          "label": "2018/08/16 【賞金総額400黄金石】自遊空間杯 ～ネットカフェ最速覚者決定戦～"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2188",
+          "label": "2018/08/09 [8月16日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2189",
+          "label": "2018/08/08 8月16日 シーズン3.3アップデートメンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2187",
+          "label": "2018/08/02 [8月9日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2184",
+          "label": "2018/07/19 【第二弾】MSIゲーミングPC「DDON推奨PC発売記念」キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2168",
+          "label": "2018/02/22 [3月8日まで]ネットカフェ特典コース報酬増量キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1148",
+          "label": "2017/08/25 【8月25日 15:00 ～ 16:30】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1147",
+          "label": "2017/08/24 公認ネットカフェ特典で「限定武器」入手キャンペーン開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1146",
+          "label": "2017/08/18 【延長】【8月18日 17:00 ～ 18:50】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1145",
+          "label": "2017/08/17 [8月17日]公認ネットカフェに来店いただく際のご注意"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1144",
+          "label": "2017/08/17 シーズン3.0大型アップデート情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1143",
+          "label": "2017/08/17 【18:30まで延長】8月17日 シーズン3.0アップデートメンテナンス"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1139",
+          "label": "2017/07/20 【特典追加】ネットカフェ特典コース「報酬増量」キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1135",
+          "label": "2017/05/18 5月18日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1130",
+          "label": "2017/04/27 [5月11日まで]ネットカフェ特典コース「経験値2.5倍＆AP2倍」キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1119",
+          "label": "2017/02/17 【公認ネットカフェ】武器11種＆防具5種が手に入る「マーキスセット」販売"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice97",
+          "label": "2016/10/13 10月13日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice96",
+          "label": "2016/10/06 10月6日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice95",
+          "label": "2016/10/06 [10月13日まで]ネットカフェ特典コース経験値2.5倍＆AP2倍キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice94",
+          "label": "2016/09/29 9月29日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice92",
+          "label": "2016/09/21 シーズン2.1アップデート情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice93",
+          "label": "2016/09/20 9月21日 シーズン2.1アップデートメンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice86",
+          "label": "2016/08/10 [8月18日まで]ネットカフェ特典コース経験値/リム2.5倍＆BO2倍キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice85",
+          "label": "2016/08/05 [9月1日まで]「1周年記念」公認ネットカフェキャンペーン開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice84",
+          "label": "2016/07/29 DDONコラボルームオープン！ 記念キャンペーンも開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice83",
+          "label": "2016/07/21 7月21日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice82",
+          "label": "2016/07/15 7月21日(木)定期メンテナンス時間変更のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice81",
+          "label": "2016/07/14 7月14日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice80",
+          "label": "2016/07/07 7月7日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice79",
+          "label": "2016/06/30 [6月30日]公認ネットカフェに来店いただく際のご注意"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice78",
+          "label": "2016/06/30 シーズン2.0アップデート情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice77",
+          "label": "2016/06/30 [7月1日より]「シーズン2開幕記念」公認ネットカフェキャンペーン開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice76",
+          "label": "2016/06/30 【19:00まで延長】6月30日 シーズン2.0アップデートメンテナンス"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice75",
+          "label": "2016/06/23 [6月30日まで]ネットカフェ特典コース経験値3倍キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice74",
+          "label": "2016/06/16 [6月23日まで]ネットカフェ特典コースBO獲得量2倍キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice73",
+          "label": "2016/06/16 [6月30日まで]トレジャーズロット「希少品の祭典」"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice72",
+          "label": "2016/06/09 6月9日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice71",
+          "label": "2016/06/03 【6月6日 10:00 ～ 11:00】臨時メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice70",
+          "label": "2016/06/02 【6月16日まで】「経験値2.5倍」＆「25分毎にBO獲得」シーズン2.0に備えよう"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice69",
+          "label": "2016/05/27 【16:00まで延長】6月2日(木)定期メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice68",
+          "label": "2016/05/26 5月26日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice67",
+          "label": "2016/05/19 5月19日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice66",
+          "label": "2016/05/19 【5月26日まで】ネットカフェ特典コース「経験値/AP/リム2.5倍」キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice65",
+          "label": "2016/05/12 【15:10まで延長】5月12日(木)定期メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice64",
+          "label": "2016/05/12 【5月26日まで】トレジャーズロット「希少品の祭典」"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice63",
+          "label": "2016/04/28 【15:00まで延長】4月28日(木)定期メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice61",
+          "label": "2016/04/28 5月19日まで「ゴールデンウィークはネットカフェでお宝ゲット」キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice59",
+          "label": "2016/04/25 【4月25日 14:30 ～ 15:30】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice58",
+          "label": "2016/04/22 【4月22日 17:30 ～ 18:30】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice57",
+          "label": "2016/04/21 【4月21日 16:40 ～ 17:40】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice56",
+          "label": "2016/04/20 【秘められた探求を、竜の大地で】シーズン1ファイナルアップデート情報"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice52",
+          "label": "2016/03/31 3月31日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice51",
+          "label": "2016/03/31 4月14日まで「公認ネットカフェ稼働1位獲得キャンペーン」開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice50",
+          "label": "2016/03/31 【4月7日まで】ネットカフェ特典コース「経験値2.5倍」キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice49",
+          "label": "2016/03/25 【3月25日 15:30 ～ 17:00】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice48",
+          "label": "2016/03/17 3月17日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice47",
+          "label": "2016/03/11 【3月11日 12:00 ～ 13:00】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice46",
+          "label": "2016/03/11 「ネットカフェ稼働時間頂上決戦!!」スペシャルボーナス実施"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice45",
+          "label": "2016/03/10 シーズン1.3アップデート情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice43",
+          "label": "2016/03/02 「ネットカフェ稼働時間 頂上決戦!!」結果発表"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice42",
+          "label": "2016/02/22 ネットカフェ限定開催「Ｖプリカ×DDONキャンペーン」"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice41",
+          "label": "2016/02/18 頑耐のクレスト登場！「降臨！十二の災厄」第4期間開始"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice40",
+          "label": "2016/02/18 ネットカフェ特典コース「経験値3倍キャンペーン」開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice39",
+          "label": "2016/02/10 2月10日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice37",
+          "label": "2016/02/10 25分毎に500BO獲得「ネットカフェ稼働時間 頂上決戦!!」開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice38",
+          "label": "2016/02/09 頑守のクレスト登場！「降臨！十二の災厄」第3期間開始"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice36",
+          "label": "2016/02/04 剛力のクレスト登場！「降臨！十二の災厄」第2期間開始"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice35",
+          "label": "2016/02/04 「希少品の祭典」シルバーチケットでレア素材を狙おう"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice34",
+          "label": "2016/02/04 【2月10日実施】定期メンテナンス日時変更のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice33",
+          "label": "2016/01/29 【1月29日 10:00 ～ 10:50】臨時メンテナンス終了のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice32",
+          "label": "2016/01/28 手にせよ石化のクレスト！「降臨！十二の災厄 」開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice31",
+          "label": "2016/01/28 【2月4日まで】ネットカフェ特典コース「素材入手率大幅アップ」キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice30",
+          "label": "2016/01/28 【2月4日まで】ネットカフェ特典コース「経験値2.5倍＆AP2倍」キャンペーン"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice29",
+          "label": "2016/01/28 1月28日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice28",
+          "label": "2016/01/07 1月7日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice15",
+          "label": "2015/12/25 年末年始の公認ネットカフェのサポート対応について"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice25",
+          "label": "2015/12/24 【12月24日 18:30 ～ 19:30】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice24",
+          "label": "2015/12/24 12月24日 報酬サポートコースなどのリファインアップデート実施"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice23",
+          "label": "2015/12/24 年末年始の定期メンテナンスについて"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice22",
+          "label": "2015/12/21 ネットカフェ限定開催「Ｖプリカ×DDONキャンペーン」"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice21",
+          "label": "2015/12/16 【12月16日 15:00 ～ 18:00】緊急メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice18",
+          "label": "2015/12/16 「年末年始もDDON！」ネットカフェオリジナル武器をゲットしよう"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice19",
+          "label": "2015/12/15 シーズン1.2アップデート情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice9",
+          "label": "2015/11/19 「希少品の祭典」シルバーチケットでレア素材を狙おう"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice8",
+          "label": "2015/11/13 【11月13日 10:00 ～ 11:00】臨時メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice7",
+          "label": "2015/11/12 【14:30まで延長】11月12日(木)定期メンテナンスのお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice6",
+          "label": "2015/11/12 ネットカフェ特典コース「BOとAP2倍キャンペーン」開催"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice5",
+          "label": "2015/11/05 11月5日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice4",
+          "label": "2015/10/29 10月29日 アップデート内容のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice2",
+          "label": "2015/10/22 シーズン1.1アップデート情報のお知らせ"
+        },
+        {
+          "type": "doc",
+          "id": "notice/notice1",
+          "label": "2015/10/22 公認ネットカフェサービス開始！ 特典武器キャンペーンも開催中"
+        }
+      ]
+    }
+  ]
+}

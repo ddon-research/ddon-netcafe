@@ -1,0 +1,69 @@
+@charset "UTF-8";
+/*--------------------------------------------------
+collaboroom
+--------------------------------------------------*/
+.collaboroom {background:#000; background-image:none; color:#fff; font-size:14px; line-height:1.5;}
+.collaboroom #wrapper {background:url(../img/collaboroom/bg.jpg) center top repeat-y;}
+
+.collaboroom .mainImg {position:relative; width:980px; height:450px; margin:-4px auto 0; background:url(../img/collaboroom/mainImg.jpg) center top no-repeat;}
+.collaboroom .sitelogo {position:absolute; left:0; top:67px;}
+/* 汎用クラス　汎用的に使うタグやクラスの細かい調整で使用する */
+/* padding-top */
+.collaboroom .pt10 {padding-top:10px;}
+.collaboroom .pt20 {padding-top:20px;}
+.collaboroom .pt30 {padding-top:30px;}
+
+/* メインエリア */
+.collaboroom .contents {position:relative; width:980px; margin:0 auto; background:url(../img/collaboroom/contents_body.jpg) left top repeat;}
+.collaboroom .contents:before {position:absolute; top:-31px; left:0; content:" "; width:980px; height:44px; background:url(../img/collaboroom/contents_head.png) top center no-repeat;}
+.collaboroom .contentsIn {width:960px; margin:0 auto; padding-bottom:10px; background:url(../img/collaboroom/contentsIn_body.png) repeat;}
+
+.collaboroom .con_box {padding:20px; margin:0 20px 30px; background-color:rgba(8, 8, 10, 0.7); border:1px solid #383835; filter:progid:DXImageTransform.Microsoft.Gradient(GradientType=0,StartColorStr=#B308080a,EndColorStr=#B308080a); overflow:hidden;}
+.collaboroom .con_box:not(:target) {filter:none;}
+
+.collaboroom .lead {padding:17px 0 16px; text-align:center;}
+
+.collaboroom .info {padding:30px 30px 10px 30px;}
+.collaboroom .info_box {clear:both; padding-bottom:20px; font-size:15px; line-height:1.5; overflow:hidden;}
+.collaboroom .info_txtL {float:left; width:458px;}
+.collaboroom .info_txtR {float:right; width:458px;}
+.collaboroom .info_txtL h3, .collaboroom .info_txtR h3 {padding-bottom:10px;}
+.collaboroom .info_txtL p {padding:0 30px 0 0;}
+.collaboroom .info_txtR p {padding:0 0 0 30px;}
+.collaboroom .info_photoL {float:left;}
+.collaboroom .info_photoR {float:right;}
+
+.collaboroom .title {margin-bottom:7px;}
+
+.collaboroom .place_txt {float:left; width:380px;}
+.collaboroom .place_txt p {padding-top:10px; line-height:1.7;}
+.collaboroom .place_photo {float:right;}
+.collaboroom .place_photo img {display:inline-block;}
+.collaboroom .place_photo img:first-child {margin-right:5px;}
+
+.collaboroom .device {display:inline-block; width:404px; height:149px; vertical-align:top; line-height:1.45;}
+.collaboroom .deviceR {margin-left:0;}
+.collaboroom .device_txt {float:left; width:263px;}
+.collaboroom .device .device_txt h4 {margin:-6px 0 10px;}
+.collaboroom .deviceR .device_txt h4 {margin:0 0 15px;}
+.collaboroom .device_photo {float:right;}
+
+.collaboroom .campaign_txt {margin-top:18px; font-size:15px;}
+.collaboroom .campaign_txt dt {display:inline-block; padding:3px 10px 0; border:1px solid #ffcb6f; color:#ffcb6f;}
+.collaboroom .campaign_txt dd {margin:10px 0 21px;}
+.collaboroom .campaign_list01 {width:477px; padding-top:13px; margin-bottom:5px; background:url(../img/collaboroom/campaign_photo.png) right 10px no-repeat; color:#fff5a7;}
+.collaboroom .campaign_list01 li {padding-bottom:7px;}
+.collaboroom .campaign_list02 {margin-bottom:-23px; font-size:14px;}
+.collaboroom .campaign_list02 {padding-bottom:5px; font-size:14px;}
+.collaboroom .campaign_list02 a, .collaboroom .campaign_list02 a:hover {padding-bottom:1px; border-bottom:1px solid #fff; color:#fff;}
+
+.collaboroom .caution_sub_title {padding-left:12px; margin-bottom:5px; background:url(../img/collaboroom/icon_arrow.png) left center no-repeat; font-size:15px; font-weight:normal;}
+.collaboroom .caution {margin-bottom:13px;}
+.collaboroom .caution a, .collaboroom .caution a:hover {padding-bottom:1px; border-bottom:1px solid #fff; color:#fff;}
+.collaboroom .caution:last-child {margin-bottom:0;}
+.collaboroom .caution li {position:relative; padding:0 0 4px 10px;}
+.collaboroom .caution li:before {position:absolute; content:"・"; left:-5px; top:0;}
+/* footer */
+.collaboroom #footer {width:100%; height:110px; background:#191919;}
+.collaboroom #footer .logo_techno {padding:20px 0 20px 0; text-align:center;} 
+.collaboroom #footer .copyright {padding-bottom:20px; font-size:12px; color:#ffffff; text-align:center;}

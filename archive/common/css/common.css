@@ -1,0 +1,196 @@
+@charset "utf-8";
+/*--------------------------------------------------
+#link
+--------------------------------------------------*/
+a:link {color:#a39a72; text-decoration:none;}
+a:visited {color:#a39a72;}
+a:hover {color:#dedddd;}
+a:active {color:#dedddd;}
+/*--------------------------------------------------
+html,body,etc
+--------------------------------------------------*/
+html {overflow:auto;}
+body {min-width:994px; background:#2a2b1f url(../img/parts/bg.png) left top repeat; color:#cbcaca;}
+img {vertical-align:bottom;}
+/* android クロームで文字が大きくバグ対策 */
+h2, h3, h4, p, span, ul, ol, dl {max-height:999999px;}
+/*--------------------------------------------------
+#wrapper
+--------------------------------------------------*/
+#wrapper {position:relative; width:100%; background:url(../img/parts/grad_bg.png) left top repeat-x; overflow:hidden;}
+/*--------------------------------------------------
+header
+--------------------------------------------------*/
+/* header */
+#header {width:100%; height:39px; background:url(../img/header/header_bg.png) center repeat-x;}
+#header ul {float:left; padding-left:15px;}
+#header ul li {float:left; padding:6px 11px 0 0;}
+/* header_img(下層ページ)*/
+#header_img {clear:both; position:relative; z-index:5; width:994px; height:170px; margin:-4px auto 0; background:url(../img/header/header_img01_mini.jpg) center top no-repeat;}
+.header_img_In {position:relative; width:994px; height:170px; margin:0 auto; text-align:center}
+
+.header_img_In h1 {position:absolute; left:29px; top:-29px; z-index:10; width:267px; height:150px; background:url(../img/logo/logo_ddon_mini.png) left top no-repeat;}
+.header_img_In .banner_manual {position:absolute; right:10px; top:-29px; z-index:10;}
+.header_img_In .banner_manual a {width:269px; height:97px; background:url(../img/banner/banner_manual.png) left top;}
+.header_img_In .banner_manual a:hover {background-position:left bottom;}
+.top .header_img_In .banner_privilege {display:none;}
+.header_img_In .banner_beginner {position:absolute; left:67px; bottom:-33px; z-index:10;}
+.header_img_In .banner_beginner a {width:299px; height:82px; background:url(../img/banner/banner_beginner_mini.png) left top no-repeat;}
+.header_img_In .banner_beginner a:hover {background-position:left bottom;}
+/* navi_top */
+.header_img_In .navi_top {position:absolute; bottom:-32px; left:-11px; right:0; z-index:8; width:1020px; height:65px; background:url(../img/navi/navi_top_bg.png) left top no-repeat;}
+.header_img_In .navi_top li.navi_top01 {position:absolute; left:437px; top:17px;}
+.header_img_In .navi_top li.navi_top01 a {width:168px; height:38px; background:url(../img/navi/navi_top_btn.png) 0 0;}
+.header_img_In .navi_top li.navi_top01 a:hover {background-position:0 -38px;}
+.header_img_In .navi_top li.navi_top02 {position:absolute; left:631px; top:17px;}
+.header_img_In .navi_top li.navi_top02 a {width:175px; height:38px; background:url(../img/navi/navi_top_btn.png) -195px 0;}
+.header_img_In .navi_top li.navi_top02 a:hover {background-position:-195px -38px;}
+.header_img_In .navi_top li.navi_top03 {position:absolute; left:829px; top:17px;}
+.header_img_In .navi_top li.navi_top03 a {width:90px; height:38px; background:url(../img/navi/navi_top_btn.png) -391px 0;}
+.header_img_In .navi_top li.navi_top03 a:hover {background-position:-391px -38px;}
+.header_img_In .slideBox {display:none;}
+/* header_img(TOP)*/
+.top #header_img {position:relative; clear:both; width:100%; height:601px; margin-top:-4px; background:#000000 url(../img/header/header_img01.jpg) center top no-repeat;}
+.top #header_img:before {content:" "; position:absolute; left:0; bottom:-14px; width:100%; height:14px; background: url(../img/header/hedaer_img_bg.png) left top repeat-x;}
+.top .header_img_In {position:relative; width:994px; height:601px; margin:0 auto; text-align:center;}
+
+.top .header_img_In  h1 {position:absolute; left:29px; top:-29px; z-index:10; width:381px; height:216px;  background:url(../img/logo/logo_ddon.png) left top;}
+.top .header_img_In .banner_beginner a {width:295px; height:128px; background:url(../img/banner/banner_beginner.png) left top;}
+.top .header_img_In .banner_beginner a:hover {background-position:left bottom;}
+.top .header_img_In .banner_privilege {display:block; position:absolute; right:71px; bottom:33px; z-index:10;}
+.top .header_img_In .banner_privilege a {width:404px; height:119px; background:url(../img/banner/banner_privilege.png) left top;}
+.top .header_img_In .banner_privilege a:hover {background-position:left bottom;}
+/*--------------------------------------------------
+contents
+--------------------------------------------------*/
+/* header_img(下層ページ)*/
+#contents {position:relative; overflow:hidden; width:960px; padding:205px 17px 0; margin:0 auto; margin-top:-170px; background:url(../img/parts/contents_bg.png) repeat-y;}
+/* header_img(TOP)*/
+.top #contents {padding-top:38px; margin-top:0;}
+/*--------------------------------------------------
+search
+--------------------------------------------------*/
+.searchFrame {background:#191919;}
+.searchFrame #searchMap {position:relative; width:680px; height:396px; background:url(../../Common/img/map/map_bg.jpg) no-repeat;}
+.searchFrame #searchMap #hokkaido a {display:block; width:125px; height:195px ;background:url(../../Common/img/map/map_hokkaido.png) no-repeat 0 0; position:absolute; top:24px; right:124px; overflow:hidden; text-indent:100%; white-space:nowrap; }
+.searchFrame #searchMap #hokkaido a:hover {background-position:0 -195px;}
+.searchFrame #searchMap #hokuriku a {display:block; width:114px; height:87px; background:url(../../Common/img/map/map_hokuriku.png) no-repeat 0 0; position:absolute; top:187px; right:245px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFrame #searchMap #hokuriku a:hover {background-position:0 -87px;}
+.searchFrame #searchMap #kantou a {display:block; width:68px; height:64px; background:url(../../Common/img/map/map_kantou.png) no-repeat 0 0; position:absolute; top:220px; right:206px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFrame #searchMap #kantou a:hover {background-position:0 -64px;}
+.searchFrame #searchMap #toukai a {display:block; width:94px; height:78px; background:url(../../Common/img/map/map_toukai.png) no-repeat 0 0; position:absolute; top:238px; right:259px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFrame #searchMap #toukai a:hover {background-position:0 -78px;}
+.searchFrame #searchMap #kansai a {display:block; width:74px; height:69px; background:url(../../Common/img/map/map_kansai.png) no-repeat 0 0; position:absolute; top:248px; left:283px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFrame #searchMap #kansai a:hover {background-position:0 -69px;}
+.searchFrame #searchMap #chugoku a {display:block; width:68px; height:36px; background:url(../../Common/img/map/map_chugoku.png) no-repeat 0 0; position:absolute; top:248px; left:220px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFrame #searchMap #chugoku a:hover {background-position:0 -36px;}
+.searchFrame #searchMap #shikoku a {display:block; width:72px; height:36px; background:url(../../Common/img/map/map_shikoku.png) no-repeat 0 0; position:absolute; top:291px; left:215px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFrame #searchMap #shikoku a:hover {background-position:0 -36px;}
+.searchFrame #searchMap #kyusyu a {display:block; width:162px; height:81px; background:url(../../Common/img/map/map_kyusyu.png) no-repeat 0 0; position:absolute; top:262px; left:53px; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFrame #searchMap #kyusyu a:hover {background-position:0 -81px;}
+
+.searchFrame #lean_overlay {position:fixed; z-index:100;  top:0; left:0; height:100%; width:100%; display:none;}
+.searchFrame #win{width:419px; height:299px; display:none;}
+.searchFrame #win .bg {width:419px; height:299px; margin:0 auto;}
+.searchFrame #win .areaname {overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFrame #win .areaBox{width:200px; margin:88px 0 0 225px;}
+.searchFrame #win .areaBox p a {display:block; float:left; width:74px; background:url(../../Common/img/map/arrow.png) no-repeat left 50%; padding-left:16px; margin-bottom:18px; font-size:15px; color:#dedddd; text-decoration:none; text-align:left;}
+.searchFrame #win .areaBox p a:hover {color:#a39a72;}
+.searchFrame .modal_close{position:absolute; top:-9px; right:-9px; display:block; z-index:2; width:27px; height:27px; background: url(../../Common/img/map/modal_close.png); text-indent:100%; white-space:nowrap; cursor:pointer;}
+.searchFrame .win01 .bg {background:url(../../Common/img/map/01_bg.png) no-repeat;}
+.searchFrame .win02 .bg {background:url(../../Common/img/map/02_bg.png) no-repeat;}
+.searchFrame .win03 .bg {background:url(../../Common/img/map/03_bg.png) no-repeat;}
+.searchFrame .win04 .bg {background:url(../../Common/img/map/04_bg.png) no-repeat;}
+.searchFrame .win05 .bg {background:url(../../Common/img/map/05_bg.png) no-repeat;}
+.searchFrame .win06 .bg {background:url(../../Common/img/map/06_bg.png) no-repeat;}
+.searchFrame .win07 .bg {background:url(../../Common/img/map/07_bg.png) no-repeat;}
+.searchFrame .win08 .bg {background:url(../../Common/img/map/08_bg.png) no-repeat;}
+
+.searchFll {position:absolute; top:20px; left:13px; width:390px; height:131px; background:url(../../Common/img/map/search_bg.png) no-repeat; font-size:13px;}
+.searchFll select,.searchFll input[type="text"] {border-style:none; border:1px solid #5c5b5b; border-radius:3px; -moz-box-shadow: inset 1px 4px 9px -6px rgba(0,0,0,0.5); -webkit-box-shadow: inset 1px 4px 9px -6px rgba(0, 0, 0, 0.5); box-shadow: inset 1px 4px 9px -6px rgba(0,0,0,0.5); outline:none;}
+.searchFll select {width:120px; height:24px; margin:32px 0 0 13px;}
+.searchFll input[type="text"] {width:222px; height:17px; padding:3px; margin:32px 0 0 8px;}
+.searchFll select:focus,.searchFll input:focus {border:solid 1px #d5d4d4;}
+.searchFll .chk1 {position:absolute; top:69px; left:13px;}
+.searchFll .chk1 img {margin:0 0 4px -2px;}
+.searchFll #sBtnSearch {margin:31px 0 0 4px;}
+.searchFll #sBtnSearch a {display:block; width:106px; height:30px; margin:11px auto 13px; background:url(../../Common/img/map/btn_search.png) no-repeat; overflow:hidden; text-indent:100%; white-space:nowrap;}
+.searchFll #sBtnSearch a:hover{background-position:0 bottom;}
+
+.btn_co_room {position:absolute; right:13px; bottom:20px; width:152px; height:95px;}
+.btn_co_room a {background:url(../img/map/btn_co_room.png) 0 0 no-repeat;}
+.btn_co_room a:hover {background-position:0 bottom;}
+/*--------------------------------------------------
+side
+--------------------------------------------------*/
+#side {float:left; width:270px; min-height:1040px; margin-bottom:10px; background:#212021 url(../img/navi/navi_left_bg.png) center bottom no-repeat;}
+#side ul.navi_support {padding:0 9px; margin:9px 0 31px;}
+#side li.navi_inquiry {margin:4px 0 2px;}
+#side li.navi_inquiry a {width:250px; height:36px; background:url(../img/navi/navi_left_inquiry.png) right 0;}
+#side li.navi_inquiry a:hover {background-position:left 0;}
+#side li.navi_qa a {width:250px; height:36px; background:url(../img/navi/navi_left_qa.png) right 0;}
+#side li.navi_qa a:hover {background-position:left 0;}
+#side ul.navi_official {padding:0 9px; margin-top:10px;}
+#side ul.navi_official li {margin-bottom:5px;}
+#side ul.navi_official li.navi_charge {margin:4px 0 2px;}
+#side li.navi_charge a {width:252px; height:108px; background:url(../img/banner/banner_capcharge.jpg) 0 0;}
+#side li.navi_charge a:hover {background-position:0 bottom;}
+#side ul.navi_sns {padding:0 7px 0 6px; margin-bottom:78px;}
+#side ul li.banner {background:#FFFFFF;}
+#side ul li.banner a:hover img {filter:alpha(opacity=80); -moz-opacity: 0.8; opacity: 0.8;}
+/*--------------------------------------------------
+main
+--------------------------------------------------*/
+#main {float:right; width:680px;}
+/*--------------------------------------------------
+footer
+--------------------------------------------------*/
+#footer{overflow:hidden; clear:both; background:#191919;}
+#footer .footer_link {overflow:hidden; position:relative; width:100%; height:30px; padding:17px 0 5px;background:#191919; border:1px solid #302f2f;}
+#footer .footer_link ul {position:relative;	left:50%; float:left;}
+#footer .footer_link ul li {position:relative; left:-50%; float:left; padding:0 15px 0 0;}
+#footer .footer_link ul li a {display:block; padding:5px 10px 5px 17px; color:#dedddd; font-size:12px; text-align:left; background:url(../img/parts/icon_arrow_gray.png) no-repeat center left;}
+#footer .footer_link ul li a:hover {color:#a39a72;} 
+
+#footer .footer_logo {overflow:hidden; position:relative; width:100%; height:62px; padding:16px 0 25px; background:#191919;}
+#footer .footer_logo ul {position:relative;	left:50%; float:left;}
+#footer .footer_logo ul li {position:relative; left:-50%; float:left;}
+#footer .footer_logo ul li.logo_techno {padding:17px 0 0 55px;}
+
+#footer .copyright {padding-bottom:25px; font-size:12px; color:#ffffff; text-align:center;}
+/*--------------------------------------------------
+99.各ページ共通クラス
+--------------------------------------------------*/
+/* 各ページ共通見出し */
+#main .sub_title {width:680px; height:47px; margin-top:7px; line-height:40px; background:url(../img/parts/sub_title.png) no-repeat; text-align:center; font-size:16px;}
+#main .sub_title span {position:relative; font-weight:bold; color:#a39a72;}
+#main .sub_title span span {display:inline-block; padding-left:5px; vertical-align:bottom; font-size:13px;}
+/* 赤地にオレンジの見出し */
+#main .obi_title {width:680px; padding:6px 0; margin-top:15px; background:#3c0312; text-align:center; font-size:15px; color:#f39700;}
+/* 黒い境界線 */
+.line_black {overflow:hidden; width:100%; background:url(../img/parts/parts_line_black.png) bottom left repeat-x;}
+/* 注意 */
+.attention {padding:13px 13px 3px 26px; margin:20px; background:#3c0312; border:3px solid #f40442;}
+.attention ul {font-size:13px; color:#f40442;}
+.attention ul li {position:relative; margin-bottom:7px; line-height:1.4;}
+.attention ul li:before {content:"・"; position:absolute; top:-1px; left:-14px; font-weight:bold;}
+.attention h3 {margin:0 0 10px -10px;}
+/* 画像置換共通 */
+a.rolled {display:block; width:100%; height:100%; text-indent:100%; white-space:nowrap; overflow:hidden;}
+/* ページTOPボタン */
+.btn_pagetop {position:fixed; bottom:20px; right:20px; z-index:12; width:113px; height:22px;}
+.btn_pagetop a {background:url(../img/parts/btn_pagetop.png) left top;}
+.btn_pagetop a:hover {background-position:left bottom;}
+/* MOREボタン */
+.btn_more a {display:block; overflow:hidden; width:157px; height:35px; margin:0 auto 12px; background:url(../img/parts/btn_more.png) 0 0 no-repeat;}
+.btn_more a:hover {background-position:right 0;}
+/* GOボタン */
+.btn_go a {display:block; overflow:hidden; width:157px; height:35px; margin:0 auto 12px; background:url(../img/parts/btn_go.png) 0 0 no-repeat;}
+.btn_go a:hover {background-position:right 0;}
+/* 詳細ボタン */
+.btn_detail a {display:block; overflow:hidden; width:113px; height:38px; background:url(../img/parts/btn_detail.png) 0 0 no-repeat;}
+.btn_detail a:hover {background-position:0 bottom;}
+/* リンク */
+.link {display:block; padding-left:13px; margin:3px 0; background:url(../../Common/img/parts/icon_arrow_grayS.png) left 50% no-repeat;}
+.link a {border-bottom:1px dotted #a39a72;}
+.link a:hover {border-bottom:1px dotted #dedddd;}
