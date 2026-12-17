@@ -16,7 +16,7 @@ const NOT_REQUESTS = [
   /^https:\/\/schema\.org$/,
   /^https:\/\/web\.archive\.org\/web\/(?:\d{14}|\*)\//,
   /^https:\/\/www\.youtube-nocookie\.com\/embed\/[A-Za-z0-9_-]{11}(?:\?[^"'`\s]*)?$/,
-  /^https:\/\/ddon-research\.github\.io\/ddon-(?:news|members|manual|shop|starting|netcafe)(?:\/|$)/,
+  /^https:\/\/ddon-research\.github\.io\/ddon-(?:news|members|manual|shop|starting|netcafe|media)(?:\/|$)/,
   /^https:\/\/docusaurus\.io\/docs\/docusaurus\.config\.js\/#baseUrl$/,
 ];
 
