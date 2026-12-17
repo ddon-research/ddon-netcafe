@@ -71,12 +71,15 @@ function innerText(n) {
 
 function parseSources() {
   const map = new Map();
-  const p = path.join(archRoot, 'SOURCES.tsv');
-  if (!fs.existsSync(p)) return map;
-  for (const line of fs.readFileSync(p, 'utf8').split(/\r?\n/).slice(1)) {
-    if (!line.trim()) continue;
-    const [archPath, host, ts, url] = line.split('\t');
-    if (archPath) map.set(archPath.replace(/\\/g, '/'), { host, ts, url });
+  for (const p of [path.join(archRoot, 'SOURCES.tsv'), path.join(recRoot, 'SOURCES-CC.tsv')]) {
+    if (!fs.existsSync(p)) continue;
+    for (const line of fs.readFileSync(p, 'utf8').split(/\r?\n/).slice(1)) {
+      if (!line.trim()) continue;
+      const [archPath, host, ts, url] = line.split('\t');
+      if (archPath && !map.has(archPath.replace(/\\/g, '/'))) {
+        map.set(archPath.replace(/\\/g, '/'), { host, ts, url });
+      }
+    }
   }
   return map;
 }
@@ -100,11 +103,18 @@ function ensureRecoveredMembersUImages() {
   fs.mkdirSync(destDir, { recursive: true });
 
   const refs = new Set();
-  for (const rel of walkFiles(archRoot)) {
-    if (!rel.endsWith('.html')) continue;
-    const txt = readMaybeGz(path.join(archRoot, rel));
-    for (const m of txt.matchAll(/https?:\/\/members\.dd-on\.jp\/+info\/u\/image\/([^"'\s)>]+)/gi)) {
-      refs.add(m[1]);
+  const scanRoots = [
+    archRoot,
+    ...(fs.existsSync(path.join(recRoot, 'notice')) ? [path.join(recRoot, 'notice')] : []),
+    ...(fs.existsSync(path.join(recRoot, 'usage')) ? [path.join(recRoot, 'usage')] : []),
+  ];
+  for (const scanRoot of scanRoots) {
+    for (const rel of walkFiles(scanRoot)) {
+      if (!rel.endsWith('.html')) continue;
+      const txt = readMaybeGz(path.join(scanRoot, rel));
+      for (const m of txt.matchAll(/https?:\/\/members\.dd-on\.jp\/+info\/u\/image\/([^"'\s)>]+)/gi)) {
+        refs.add(m[1]);
+      }
     }
   }
 
@@ -475,21 +485,26 @@ function extractStores() {
 // 6. Notice metadata index (110 notices)
 // ---------------------------------------------------------------------------
 function extractNotices() {
-  const noticeDir = path.join(archRoot, 'notice');
   const out = [];
-  for (const fname of fs.readdirSync(noticeDir)) {
-    if (!/^notice\d+\.html$/i.test(fname)) continue;
-    const html = readMaybeGz(path.join(noticeDir, fname));
-    const doc = parse(html);
-    const h3 = findNode(doc, (n) => n.tagName === 'h3' && hasClass(n, 'sub_title'));
-    const dateP = findNode(doc, (n) => n.tagName === 'p' && hasClass(n, 'date'));
-    const num = parseInt(fname.replace(/\D/g, ''), 10);
-    out.push({
-      docId: `notice/${fname.replace(/\.html$/i, '')}`,
-      num,
-      date: dateP ? innerText(dateP).trim() : '',
-      title: h3 ? innerText(h3).replace(/\s+/g, ' ').trim() : fname,
-    });
+  const seen = new Set();
+  for (const baseRoot of [archRoot, recRoot]) {
+    const noticeDir = path.join(baseRoot, 'notice');
+    if (!fs.existsSync(noticeDir)) continue;
+    for (const fname of fs.readdirSync(noticeDir)) {
+      if (!/^notice\d+\.html$/i.test(fname) || seen.has(fname)) continue;
+      seen.add(fname);
+      const html = readMaybeGz(path.join(noticeDir, fname));
+      const doc = parse(html);
+      const h3 = findNode(doc, (n) => n.tagName === 'h3' && hasClass(n, 'sub_title'));
+      const dateP = findNode(doc, (n) => n.tagName === 'p' && hasClass(n, 'date'));
+      const num = parseInt(fname.replace(/\D/g, ''), 10);
+      out.push({
+        docId: `notice/${fname.replace(/\.html$/i, '')}`,
+        num,
+        date: dateP ? innerText(dateP).trim() : '',
+        title: h3 ? innerText(h3).replace(/\s+/g, ' ').trim() : fname,
+      });
+    }
   }
   out.sort((a, b) => b.date.localeCompare(a.date) || b.num - a.num);
   return out;
@@ -754,9 +769,27 @@ const cssOut = cssSpecs
 fs.mkdirSync(path.dirname(cssOutPath), { recursive: true });
 fs.writeFileSync(cssOutPath, cssOut, 'utf8');
 
-// Port all genuine HTML pages
+// Port all genuine HTML pages (archive/ + recovered/notice|usage)
 const SKIP_HTML = new Set(['shop/list.ac13.html', 'shop/list.ac14.html', 'support/inquiry.trouble.html']);
-const htmlFiles = walkFiles(archRoot).filter((rel) => rel.endsWith('.html') && !SKIP_HTML.has(rel));
+const htmlSourceMap = new Map();
+for (const rel of walkFiles(archRoot)) {
+  if (rel.endsWith('.html') && !SKIP_HTML.has(rel)) {
+    htmlSourceMap.set(rel, { abs: path.join(archRoot, rel), label: 'archive' });
+  }
+}
+for (const sub of ['notice', 'usage']) {
+  const recSub = path.join(recRoot, sub);
+  if (!fs.existsSync(recSub)) continue;
+  for (const fname of walkFiles(recSub)) {
+    if (!fname.endsWith('.html')) continue;
+    const rel = `${sub}/${fname}`;
+    if (!htmlSourceMap.has(rel) && !SKIP_HTML.has(rel)) {
+      htmlSourceMap.set(rel, { abs: path.join(recSub, fname), label: 'recovered' });
+    }
+  }
+}
+const htmlFiles = [...htmlSourceMap.keys()].sort();
+const portedRels = new Set(htmlFiles);
 
 const dates = {};
 let portedCount = 0;
@@ -769,7 +802,8 @@ function docIdAndSlug(rel) {
 }
 
 for (const rel of htmlFiles) {
-  const html = readMaybeGz(path.join(archRoot, rel));
+  const srcEntry = htmlSourceMap.get(rel);
+  const html = readMaybeGz(srcEntry.abs);
   const doc = parse(html);
   const titleNode = findNode(doc, (n) => n.tagName === 'title');
   const titleText = (titleNode ? innerText(titleNode) : rel).trim();
@@ -792,7 +826,7 @@ for (const rel of htmlFiles) {
     'custom_edit_url: null',
     '---',
     '',
-    `{/* Ported from archive/${rel} by tools/port.mjs */}`,
+    `{/* Ported from ${srcEntry.label}/${rel} by tools/port.mjs */}`,
     '',
     `<div className=${JSON.stringify(wrapCls)} id=${JSON.stringify(bodyId)}>`,
     bodyJsx,
@@ -809,7 +843,7 @@ for (const rel of htmlFiles) {
   dates[docId] = {
     origPath: rel === 'index.html' ? '' : rel,
     captured: formatCaptured(srcMeta.ts),
-    url: srcMeta.url || '',
+    url: /^https:\/\/web\.archive\.org\//i.test(srcMeta.url || '') ? srcMeta.url : '',
   };
 }
 
@@ -881,7 +915,8 @@ const STUBS = [
   },
 ];
 
-for (const st of STUBS) {
+const activeStubs = STUBS.filter((st) => !portedRels.has(st.origRel));
+for (const st of activeStubs) {
   const wbUrl = `https://web.archive.org/web/*/http://netcafe.dd-on.jp/${st.origRel}`;
   const mainBody = [
     '<div id="main" className="column">',
@@ -991,7 +1026,7 @@ const missingLines = [
 fs.writeFileSync(missingMdPath, missingLines.join('\n'), 'utf8');
 
 console.log(
-  `port: ${portedCount} pages ported, ${STUBS.length} stubs created, ${stores.length} stores extracted, ` +
+  `port: ${portedCount} pages ported, ${activeStubs.length} stubs created, ${stores.length} stores extracted, ` +
     `${notices.length} notices indexed, ${copiedImages.size} images copied, ` +
     `${recStats.recoveredCount}/${recStats.totalReferenced} members_u recovered, ${missingEntries.length} missing assets`
 );

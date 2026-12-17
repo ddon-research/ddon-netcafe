@@ -80,11 +80,29 @@
   "sidebar.starting.doc.2019/02/21 [2月28日まで]ネットカフェ特典コース報酬増量キャンペーン": {
     "message": "2019/02/21 [Until February 28] Net Cafe Privilege Course Increased Rewards Campaign"
   },
+  "sidebar.starting.doc.2019/02/15 【2月15日 12:00 ～ 12:30】緊急メンテナンスのお知らせ": {
+    "message": "2019/02/15 [February 15, 12:00 - 12:30] Notice of Emergency Maintenance"
+  },
   "sidebar.starting.doc.2019/02/12 【実施時間変更】2月14日COGシステムメンテナンスのお知らせ": {
     "message": "2019/02/12 [Schedule Changed] Notice of February 14 COG System Maintenance"
   },
   "sidebar.starting.doc.2019/01/17 [1月24日まで]ネットカフェ特典コース報酬増量キャンペーン": {
     "message": "2019/01/17 [Until January 24] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/12/27 [15:00まで延長]1月10日(木)定期メンテナンス時間変更のお知らせ": {
+    "message": "2018/12/27 [Extended until 15:00] Notice of Regular Maintenance Time Change for January 10 (Thu)"
+  },
+  "sidebar.starting.doc.2018/12/27 1月3日(木)定期メンテナンスのスキップについて": {
+    "message": "2018/12/27 Regarding Skipping Regular Maintenance on January 3 (Thu)"
+  },
+  "sidebar.starting.doc.2018/12/20 [1月10日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/12/20 [Until January 10] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/12/13 [14:30まで延長] 12月13日(木)定期メンテナンスのお知らせ": {
+    "message": "2018/12/13 [Extended until 14:30] Notice of Regular Maintenance on December 13 (Thu)"
+  },
+  "sidebar.starting.doc.2018/12/13 シーズン3.4アップデート記念キャンペーン": {
+    "message": "2018/12/13 Season 3.4 Update Commemorative Campaign"
   },
   "sidebar.starting.doc.2018/12/06 シーズン3.4アップデート情報のお知らせ": {
     "message": "2018/12/06 Notice of Season 3.4 Update Information"
@@ -97,6 +115,36 @@
   },
   "sidebar.starting.doc.2018/11/15 [11月22日まで]ネットカフェ特典コース報酬増量キャンペーン": {
     "message": "2018/11/15 [Until November 22] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/11/15 [好評につき期間延長]強化済みで登場！『ブラックヴェノム装備セット』販売": {
+    "message": "2018/11/15 [Extended by Popular Demand] Now Available Pre-Upgraded! \"Black Venom Equipment Set\" Sale"
+  },
+  "sidebar.starting.doc.2018/11/09 【追記】【11月9日 11:00 ～ 11:55】緊急メンテナンスのお知らせ": {
+    "message": "2018/11/09 [Update] [November 9, 11:00 - 11:55] Notice of Emergency Maintenance"
+  },
+  "sidebar.starting.doc.2018/10/18 [10月25日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/10/18 [Until October 25] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/10/12 【追記】[10月12日 10:00 ～ 10:40]臨時メンテナンスのお知らせ": {
+    "message": "2018/10/12 [Update] [October 12, 10:00 - 10:40] Notice of Temporary Maintenance"
+  },
+  "sidebar.starting.doc.2018/10/11 限定武器「オーフリングブレイカー【森】」プレゼントキャンペーン": {
+    "message": "2018/10/11 Limited Weapon \"Olfring Breaker [Forest]\" Gift Campaign"
+  },
+  "sidebar.starting.doc.2018/10/05 [9:00開始]10月11日(木)定期メンテナンス時間変更のお知らせ": {
+    "message": "2018/10/05 [Starts at 9:00] Notice of Regular Maintenance Time Change for October 11 (Thu)"
+  },
+  "sidebar.starting.doc.2018/10/03 【追記】【10月3日 9:00 ～ 10:10】臨時メンテナンスのお知らせ": {
+    "message": "2018/10/03 [Update] [October 3, 9:00 - 10:10] Notice of Temporary Maintenance"
+  },
+  "sidebar.starting.doc.2018/09/20 [9月27日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/09/20 [Until September 27] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/09/14 【9月14日 15:00 ～ 17:00】緊急メンテナンスのお知らせ": {
+    "message": "2018/09/14 [September 14, 15:00 - 17:00] Notice of Emergency Maintenance"
+  },
+  "sidebar.starting.doc.2018/08/23 【公認ネットカフェ】シーズン3.3アップデート記念キャンペーン": {
+    "message": "2018/08/23 [Official Net Cafe] Season 3.3 Update Commemorative Campaign"
   },
   "sidebar.starting.doc.2018/08/16 シーズン3.3アップデート情報のお知らせ": {
     "message": "2018/08/16 Notice of Season 3.3 Update Information"
@@ -113,11 +161,119 @@
   "sidebar.starting.doc.2018/08/02 [8月9日まで]ネットカフェ特典コース報酬増量キャンペーン": {
     "message": "2018/08/02 [Until August 9] Net Cafe Privilege Course Increased Rewards Campaign"
   },
+  "sidebar.starting.doc.2018/07/19 [8月22日まで]PayNetCafe販売アイテムが30%OFF！": {
+    "message": "2018/07/19 [Until August 22] 30% Off PayNetCafe Store Items!"
+  },
+  "sidebar.starting.doc.2018/07/19 限定武器「至高・オーフリングダガー【翠】」プレゼントキャンペーン": {
+    "message": "2018/07/19 Limited Weapon \"Supreme Olfring Daggers [Green]\" Gift Campaign"
+  },
   "sidebar.starting.doc.2018/07/19 【第二弾】MSIゲーミングPC「DDON推奨PC発売記念」キャンペーン": {
     "message": "2018/07/19 [Part 2] MSI Gaming PC \"DDON Recommended PC Launch Celebration\" Campaign"
   },
+  "sidebar.starting.doc.2018/07/12 [7月19日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/07/12 [Until July 19] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/06/21 [6月28日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/06/21 [Until June 28] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/06/14 【公認ネットカフェ】限定武器「オーフリングワンズ」プレゼントキャンペーン": {
+    "message": "2018/06/14 [Official Net Cafe] Limited Weapon \"Olfring Wands\" Gift Campaign"
+  },
+  "sidebar.starting.doc.2018/05/31 [6月7日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/05/31 [Until June 7] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/05/17 [5月24日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/05/17 [Until May 24] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/04/27 【4月27日 13:30 ～ 14:30】緊急メンテナンスのお知らせ": {
+    "message": "2018/04/27 [April 27, 13:30 - 14:30] Notice of Emergency Maintenance"
+  },
+  "sidebar.starting.doc.2018/04/26 5月3日(木)定期メンテナンスのスキップについて": {
+    "message": "2018/04/26 Regarding Skipping Regular Maintenance on May 3 (Thu)"
+  },
+  "sidebar.starting.doc.2018/04/26 [5月10日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/04/26 [Until May 10] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/04/19 限定武器「オーフリングガード【森】」入手キャンペーン開催": {
+    "message": "2018/04/19 Limited Weapon \"Olfring Guard [Forest]\" Acquisition Campaign Held"
+  },
+  "sidebar.starting.doc.2018/04/13 【開催店舗追加】MSIゲーミングPC「DDON推奨PC発売記念」キャンペーン": {
+    "message": "2018/04/13 [Participating Stores Added] MSI Gaming PC \"DDON Recommended PC Release Commemoration\" Campaign"
+  },
+  "sidebar.starting.doc.2018/04/11 シーズン3.2アップデート情報のお知らせ": {
+    "message": "2018/04/11 Notice of Season 3.2 Update Information"
+  },
+  "sidebar.starting.doc.2018/04/05 4月12日 シーズン3.2アップデートメンテナンスのお知らせ": {
+    "message": "2018/04/05 Notice of April 12 Season 3.2 Update Maintenance"
+  },
+  "sidebar.starting.doc.2018/04/02 4月9日 カプコンオンラインゲームズ システムメンテナンスのお知らせ": {
+    "message": "2018/04/02 Notice of April 9 Capcom Online Games System Maintenance"
+  },
+  "sidebar.starting.doc.2018/03/22 [3月29日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/03/22 [Until March 29] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/03/01 限定武器「オーフリングダガー」入手キャンペーン開催": {
+    "message": "2018/03/01 Limited Weapon \"Olfring Daggers\" Acquisition Campaign Held"
+  },
   "sidebar.starting.doc.2018/02/22 [3月8日まで]ネットカフェ特典コース報酬増量キャンペーン": {
     "message": "2018/02/22 [Until March 8] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2018/02/20 2月22日 公認ネットカフェサイトメンテナンスのお知らせ": {
+    "message": "2018/02/20 Notice of February 22 Official Net Cafe Site Maintenance"
+  },
+  "sidebar.starting.doc.2018/01/16 1月23日 カプコンオンラインゲームズ システムメンテナンスのお知らせ": {
+    "message": "2018/01/16 Notice of January 23 Capcom Online Games System Maintenance"
+  },
+  "sidebar.starting.doc.2018/01/11 [1月25日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2018/01/11 [Until January 25] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2017/12/21 年末年始の定期メンテナンスについて": {
+    "message": "2017/12/21 Regular Maintenance Schedule During the Year-End & New Year Holidays"
+  },
+  "sidebar.starting.doc.2017/12/21 [1月11日まで]ネットカフェ特典コース「シルバーチケット2倍」キャンペーン": {
+    "message": "2017/12/21 [Until January 11] Net Cafe Privilege Course \"2x Silver Tickets\" Campaign"
+  },
+  "sidebar.starting.doc.2017/12/21 [1月4日まで]ネットカフェ特典コース報酬増量キャンペーン": {
+    "message": "2017/12/21 [Until January 4] Net Cafe Privilege Course Increased Rewards Campaign"
+  },
+  "sidebar.starting.doc.2017/12/21 年末年始の公認ネットカフェのサポート対応について": {
+    "message": "2017/12/21 Official Net Cafe Support Hours During the Year-End & New Year Holidays"
+  },
+  "sidebar.starting.doc.2017/12/15 【12月18日 10:00 ～ 11:30】臨時メンテナンスのお知らせ": {
+    "message": "2017/12/15 [December 18, 10:00 - 11:30] Notice of Temporary Maintenance"
+  },
+  "sidebar.starting.doc.2017/12/13 シーズン3.1アップデート情報のお知らせ": {
+    "message": "2017/12/13 Notice of Season 3.1 Update Information"
+  },
+  "sidebar.starting.doc.2017/11/22 [11月30日まで]ネットカフェ特典コース「経験値2.5倍」キャンペーン": {
+    "message": "2017/11/22 [Until November 30] Net Cafe Privilege Course \"2.5x EXP\" Campaign"
+  },
+  "sidebar.starting.doc.2017/11/22 【15:00まで延長】[11月22日実施]定期メンテナンス日時変更のお知らせ": {
+    "message": "2017/11/22 [Extended until 15:00] [Scheduled for November 22] Notice of Regular Maintenance Schedule Change"
+  },
+  "sidebar.starting.doc.2017/11/09 [11月16日まで]ネットカフェ特典コース「経験値2.5倍」キャンペーン": {
+    "message": "2017/11/09 [Until November 16] Net Cafe Privilege Course \"2.5x EXP\" Campaign"
+  },
+  "sidebar.starting.doc.2017/10/26 【最終強化でIR88】公認ネットカフェ特典で「限定武器」入手キャンペーン開催": {
+    "message": "2017/10/26 [IR88 at Max Upgrade] Official Net Cafe Privilege \"Limited Weapon\" Acquisition Campaign Held"
+  },
+  "sidebar.starting.doc.2017/10/20 【10月20日 12:15 ～ 16:15】緊急メンテナンスのお知らせ": {
+    "message": "2017/10/20 [October 20, 12:15 - 16:15] Notice of Emergency Maintenance"
+  },
+  "sidebar.starting.doc.2017/10/19 【16:00まで延長】10月19日(木)定期メンテナンスのお知らせ": {
+    "message": "2017/10/19 [Extended until 16:00] Notice of Regular Maintenance on October 19 (Thu)"
+  },
+  "sidebar.starting.doc.2017/10/10 【延長】【10月10日 13:30 ～ 15:00】緊急メンテナンスのお知らせ": {
+    "message": "2017/10/10 [Extended] [October 10, 13:30 - 15:00] Notice of Emergency Maintenance"
+  },
+  "sidebar.starting.doc.2017/10/05 [10月19日まで]ネットカフェ特典コース「経験値2.5倍/AP2倍」キャンペーン": {
+    "message": "2017/10/05 [Until October 19] Net Cafe Privilege Course \"2.5x EXP / 2x AP\" Campaign"
+  },
+  "sidebar.starting.doc.2017/09/14 【9月14日 19:00 ～ 19:40】緊急メンテナンスのお知らせ": {
+    "message": "2017/09/14 [September 14, 19:00 - 19:40] Notice of Emergency Maintenance"
+  },
+  "sidebar.starting.doc.2017/09/07 [9月21日まで]ネットカフェ特典コース「経験値2.5倍」キャンペーン": {
+    "message": "2017/09/07 [Until September 21] Net Cafe Privilege Course \"2.5x EXP\" Campaign"
   },
   "sidebar.starting.doc.2017/08/25 【8月25日 15:00 ～ 16:30】緊急メンテナンスのお知らせ": {
     "message": "2017/08/25 [August 25, 15:00 - 16:30] Notice of Emergency Maintenance"
@@ -137,17 +293,86 @@
   "sidebar.starting.doc.2017/08/17 【18:30まで延長】8月17日 シーズン3.0アップデートメンテナンス": {
     "message": "2017/08/17 [Extended to 18:30] August 17 Season 3.0 Update Maintenance"
   },
+  "sidebar.starting.doc.2017/08/10 [8月17日まで]ネットカフェ特典コース「経験値2.5倍＆PP2.5倍」キャンペーン": {
+    "message": "2017/08/10 [Until August 17] Net Cafe Privilege Course \"2.5x EXP & 2.5x PP\" Campaign"
+  },
+  "sidebar.starting.doc.2017/07/27 コラボルーム1周年記念キャンペーン": {
+    "message": "2017/07/27 Collaboration Room 1st Anniversary Campaign"
+  },
   "sidebar.starting.doc.2017/07/20 【特典追加】ネットカフェ特典コース「報酬増量」キャンペーン": {
     "message": "2017/07/20 [Bonus Added] Net Cafe Privilege Course \"Increased Rewards\" Campaign"
+  },
+  "sidebar.starting.doc.2017/07/07 【7月7日 15:00 ～ 16:00】緊急メンテナンス終了のお知らせ": {
+    "message": "2017/07/07 [July 7, 15:00 - 16:00] Notice of Emergency Maintenance Completion"
+  },
+  "sidebar.starting.doc.2017/06/22 [6月29日まで]ネットカフェ特典コース『安心アシストコース』発動キャンペーン": {
+    "message": "2017/06/22 [Until June 29] Net Cafe Privilege Course \"Safety Assist Course\" Activation Campaign"
+  },
+  "sidebar.starting.doc.2017/06/15 [6月22日まで]ネットカフェ特典コース「BO獲得量2倍」キャンペーン": {
+    "message": "2017/06/15 [Until June 22] Net Cafe Privilege Course \"2x BO Acquisition\" Campaign"
   },
   "sidebar.starting.doc.2017/05/18 5月18日 アップデート内容のお知らせ": {
     "message": "2017/05/18 Notice of May 18 Update Details"
   },
+  "sidebar.starting.doc.2017/04/27 【4月27日 16:00 ～ 16:50】緊急メンテナンス終了のお知らせ": {
+    "message": "2017/04/27 [April 27, 16:00 - 16:50] Notice of Emergency Maintenance Completion"
+  },
+  "sidebar.starting.doc.2017/04/27 4月27日 アップデート内容のお知らせ": {
+    "message": "2017/04/27 Notice of April 27 Update Details"
+  },
+  "sidebar.starting.doc.2017/04/27 5月4日(木)定期メンテナンスのスキップについて": {
+    "message": "2017/04/27 Regarding Skipping Regular Maintenance on May 4 (Thu)"
+  },
   "sidebar.starting.doc.2017/04/27 [5月11日まで]ネットカフェ特典コース「経験値2.5倍＆AP2倍」キャンペーン": {
     "message": "2017/04/27 [Until May 11] Net Cafe Privilege Course \"2.5x EXP & 2x AP\" Campaign"
   },
+  "sidebar.starting.doc.2017/04/07 【4月10日 10:00 ～ 11:00】臨時メンテナンスのお知らせ": {
+    "message": "2017/04/07 [April 10, 10:00 - 11:00] Notice of Temporary Maintenance"
+  },
+  "sidebar.starting.doc.2017/04/06 4月6日 アップデート内容のお知らせ": {
+    "message": "2017/04/06 Notice of April 6 Update Details"
+  },
+  "sidebar.starting.doc.2017/03/30 3月30日 アップデート内容のお知らせ": {
+    "message": "2017/03/30 Notice of March 30 Update Details"
+  },
+  "sidebar.starting.doc.2017/03/24 3月24日 アップデート内容のお知らせ": {
+    "message": "2017/03/24 Notice of March 24 Update Details"
+  },
+  "sidebar.starting.doc.2017/03/23 [4月6日まで]ネカフェでDDONを始めよう「ネットカフェ春休みキャンペーン」": {
+    "message": "2017/03/23 [Until April 6] Start DDON at a Net Cafe: \"Net Cafe Spring Break Campaign\""
+  },
+  "sidebar.starting.doc.2017/03/22 [3月24日実施]定期メンテナンス日時変更のお知らせ": {
+    "message": "2017/03/22 [Scheduled for March 24] Notice of Regular Maintenance Schedule Change"
+  },
+  "sidebar.starting.doc.2017/03/17 【3月17日 14:00 ～ 15:50】緊急メンテナンスのお知らせ": {
+    "message": "2017/03/17 [March 17, 14:00 - 15:50] Notice of Emergency Maintenance"
+  },
+  "sidebar.starting.doc.2017/03/16 【18:00まで延長】3月16日 シーズン2.3アップデートメンテナンスのお知らせ": {
+    "message": "2017/03/16 [Extended until 18:00] Notice of March 16 Season 2.3 Update Maintenance"
+  },
+  "sidebar.starting.doc.2017/03/15 【追記】シーズン2.3アップデート情報のお知らせ": {
+    "message": "2017/03/15 [Update] Notice of Season 2.3 Update Information"
+  },
+  "sidebar.starting.doc.2017/03/01 【追記】[3月9日まで]ネットカフェ特典コース「経験値/PP2.5倍」キャンペーン": {
+    "message": "2017/03/01 [Update] [Until March 9] Net Cafe Privilege Course \"2.5x EXP / PP\" Campaign"
+  },
   "sidebar.starting.doc.2017/02/17 【公認ネットカフェ】武器11種＆防具5種が手に入る「マーキスセット」販売": {
     "message": "2017/02/17 [Official Net Cafe] \"Marquis Set\" Sale: Get 11 Weapons & 5 Armor Pieces"
+  },
+  "sidebar.starting.doc.2017/02/16 2月16日 アップデート内容のお知らせ": {
+    "message": "2017/02/16 Notice of February 16 Update Details"
+  },
+  "sidebar.starting.doc.2017/02/09 2月9日 アップデート内容のお知らせ": {
+    "message": "2017/02/09 Notice of February 9 Update Details"
+  },
+  "sidebar.starting.doc.2017/02/07 2月14日 カプコンオンラインゲームズ システムメンテナンスのお知らせ": {
+    "message": "2017/02/07 Notice of February 14 Capcom Online Games System Maintenance"
+  },
+  "sidebar.starting.doc.2017/01/19 [1月26日まで]ネットカフェ特典コース「経験値/PP2.5倍」キャンペーン": {
+    "message": "2017/01/19 [Until January 26] Net Cafe Privilege Course \"2.5x EXP / PP\" Campaign"
+  },
+  "sidebar.starting.doc.2016/12/15 シーズン2.2アップデート情報のお知らせ": {
+    "message": "2016/12/15 Notice of Season 2.2 Update Information"
   },
   "sidebar.starting.doc.2016/10/13 10月13日 アップデート内容のお知らせ": {
     "message": "2016/10/13 Notice of October 13 Update Details"
