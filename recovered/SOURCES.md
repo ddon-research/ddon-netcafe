@@ -8,6 +8,7 @@ Six UI sprites referenced by `netcafe.dd-on.jp` HTML and CSS files returned IIS 
 - `recovered/common/img/parts/_parts_ui_breadcrumb_next.png` ← `D:\ddon-members\archive\common\img\parts\_parts_ui_breadcrumb_next.png` (239 bytes, SHA-256 `e61dc85e19ff121da3b41be187e3dadf482e32c5ae845cdaa6f140176a916c4d`; identical in `D:\ddon-starting\static\assets\_parts_ui_breadcrumb_next.png`)
 - `recovered/notice/img/parts/_parts_border.gif` ← `D:\ddon-members\archive\common\img\parts\_parts_border.gif` (44 bytes, SHA-256 `32b2721a0d3c6950dac016223af8d222fe933ddb255006c00f763ffeb9b35cf7`)
 - `recovered/notice/img/parts/_parts_informationArticle_h4.jpg` ← `D:\ddon-members\archive\common\img\parts\_parts_informationArticle_h4.jpg` (472 bytes, SHA-256 `53690f00e15131148db1a2b76526f7105aead184a24f146fb9e82d5a23f9ac9e`)
+- `recovered/entry/img/logo_techno.png` ← `D:\ddon-netcafe\archive\common\img\logo\logo_techno.png` (275×38 TechnoBlood logo, 3,446 bytes, SHA-256 `0337cd3113e4` — exact dimension & asset match for `entry/ddon1511.html`)
 
 ## Recovered Notice Body Images (`members.dd-on.jp/info/u/image/*`)
 

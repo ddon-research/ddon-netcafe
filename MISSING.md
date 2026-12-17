@@ -1,6 +1,6 @@
 # Missing Assets
 
-Total unique missing asset references: **166** (each renders `<MissingImg />` in JSX or `none` in CSS).
+Total unique missing asset references: **165** (each renders `<MissingImg />` in JSX or `none` in CSS).
 
 | Missing Asset Path | Referenced By |
 | --- | --- |
@@ -52,7 +52,6 @@ Total unique missing asset references: **166** (each renders `<MissingImg />` in
 | `common/img/banner/slider/bnr_camEXP3times.jpg` | `notice/notice40.html` |
 | `common/img/banner/slider/bnr_pay170217.jpg` | `notice/notice1119.html` |
 | `entry/img/chara.png` | `entry/ddon1511.html` |
-| `entry/img/logo_techno.png` | `entry/ddon1511.html` |
 | `members_u/info/u/image/1007_2.jpg` | `notice/notice85.html` |
 | `members_u/info/u/image/1007_3.jpg` | `notice/notice85.html` |
 | `members_u/info/u/image/1007_6.jpg` | `notice/notice85.html` |
